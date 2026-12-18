@@ -1,0 +1,9 @@
+Introduction aux réseaux informatiques
+
+Un réseau informatique permet à plusieurs équipements de communiquer et de partager des ressources.
+
+Un commutateur assure principalement la communication entre équipements d'un même réseau local. Un routeur permet l'interconnexion de réseaux différents grâce au routage des paquets IP.
+
+Les VLAN permettent de segmenter logiquement un réseau local afin de mieux organiser les communications. Le protocole DHCP attribue automatiquement des paramètres réseau aux équipements, tandis que le DNS facilite la résolution des noms en adresses IP.
+
+La sécurité des réseaux repose notamment sur les pare-feu, le contrôle des accès, le chiffrement et la supervision. Les VPN permettent d'établir des communications protégées à travers un réseau non fiable.

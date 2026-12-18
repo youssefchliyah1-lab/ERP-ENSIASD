@@ -1,0 +1,11 @@
+﻿code,name,track,track_name,teacher
+M01,ERP,F01,MGSI,P01
+M02,Gouvernance SI,F01,MGSI,P02
+M03,Bases de données,F01,MGSI,P03
+M04,Réseaux,F01,MGSI,P04
+M05,Gestion de projet,F01,MGSI,P05
+M06,Python,F02,Filière Data (fictive),P06
+M07,Statistiques,F02,Filière Data (fictive),P07
+M08,Machine Learning,F02,Filière Data (fictive),P08
+M09,Data Engineering,F02,Filière Data (fictive),P01
+M10,Visualisation,F02,Filière Data (fictive),P02

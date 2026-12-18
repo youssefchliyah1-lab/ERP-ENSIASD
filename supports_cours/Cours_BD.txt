@@ -1,0 +1,9 @@
+Introduction aux bases de données relationnelles
+
+Une base de données relationnelle organise les informations sous forme de tables composées de lignes et de colonnes.
+
+Chaque table peut posséder une clé primaire permettant d'identifier chaque enregistrement de manière unique. Une clé étrangère permet d'établir une relation entre plusieurs tables et de garantir l'intégrité référentielle.
+
+Le langage SQL permet de consulter, d'insérer, de modifier et de supprimer les données. La normalisation vise à réduire la redondance et les anomalies de mise à jour.
+
+Un système de gestion de base de données, tel que PostgreSQL, assure le stockage, la sécurité et la gestion des transactions. Les propriétés ACID contribuent à garantir la fiabilité de ces transactions.

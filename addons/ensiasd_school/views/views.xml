@@ -1,0 +1,334 @@
+<odoo>
+  <record id="view_track_list" model="ir.ui.view">
+    <field name="name">school.track.list</field>
+    <field name="model">school.track</field>
+    <field name="arch" type="xml">
+      <list>
+        <field name="name" />
+        <field name="code" />
+      </list>
+    </field>
+  </record>
+  <record id="view_track_form" model="ir.ui.view">
+    <field name="name">school.track.form</field>
+    <field name="model">school.track</field>
+    <field name="arch" type="xml">
+      <form>
+        <sheet>
+          <group>
+            <field name="name" />
+            <field name="code" />
+          </group>
+        </sheet>
+      </form>
+    </field>
+  </record>
+  <record id="action_track" model="ir.actions.act_window">
+    <field name="name">Filières</field>
+    <field name="res_model">school.track</field>
+    <field name="view_mode">list,form</field>
+  </record>
+  <record id="view_teacher_list" model="ir.ui.view">
+    <field name="name">school.teacher.list</field>
+    <field name="model">school.teacher</field>
+    <field name="arch" type="xml">
+      <list>
+        <field name="name" />
+        <field name="code" />
+        <field name="email" />
+      </list>
+    </field>
+  </record>
+  <record id="view_teacher_form" model="ir.ui.view">
+    <field name="name">school.teacher.form</field>
+    <field name="model">school.teacher</field>
+    <field name="arch" type="xml">
+      <form>
+        <sheet>
+          <group>
+            <field name="name" />
+            <field name="code" />
+            <field name="email" />
+            <field name="phone" />
+            <field name="employee_id" groups="ensiasd_school.group_school_admin" />
+            <field name="user_id" groups="ensiasd_school.group_school_admin" />
+          </group>
+        </sheet>
+      </form>
+    </field>
+  </record>
+  <record id="action_teacher" model="ir.actions.act_window">
+    <field name="name">Professeurs</field>
+    <field name="res_model">school.teacher</field>
+    <field name="view_mode">list,form</field>
+  </record>
+  <record id="view_student_list" model="ir.ui.view">
+    <field name="name">school.student.list</field>
+    <field name="model">school.student</field>
+    <field name="arch" type="xml">
+      <list>
+        <field name="name" />
+        <field name="code" />
+        <field name="email" />
+        <field name="track_id" />
+      </list>
+    </field>
+  </record>
+  <record id="view_student_form" model="ir.ui.view">
+    <field name="name">school.student.form</field>
+    <field name="model">school.student</field>
+    <field name="arch" type="xml">
+      <form>
+        <sheet>
+          <group>
+            <field name="name" />
+            <field name="code" />
+            <field name="email" />
+            <field name="phone" />
+            <field name="track_id" />
+            <field name="partner_id" groups="ensiasd_school.group_school_admin" />
+            <field name="user_id" groups="ensiasd_school.group_school_admin" />
+          </group>
+          <field name="enrollment_ids" readonly="1" groups="ensiasd_school.group_school_admin,ensiasd_school.group_school_student" />
+        </sheet>
+      </form>
+    </field>
+  </record>
+  <record id="action_student" model="ir.actions.act_window">
+    <field name="name">Étudiants</field>
+    <field name="res_model">school.student</field>
+    <field name="view_mode">list,form</field>
+  </record>
+  <record id="view_module_list" model="ir.ui.view">
+    <field name="name">school.module.list</field>
+    <field name="model">school.module</field>
+    <field name="arch" type="xml">
+      <list>
+        <field name="name" />
+        <field name="code" />
+        <field name="track_id" />
+        <field name="teacher_id" />
+        <field name="semester" />
+      </list>
+    </field>
+  </record>
+  <record id="view_module_form" model="ir.ui.view">
+    <field name="name">school.module.form</field>
+    <field name="model">school.module</field>
+    <field name="arch" type="xml">
+      <form>
+        <sheet>
+          <group>
+            <field name="name" />
+            <field name="code" />
+            <field name="track_id" />
+            <field name="teacher_id" />
+            <field name="semester" />
+          </group>
+          <field name="element_ids" readonly="1" />
+        </sheet>
+      </form>
+    </field>
+  </record>
+  <record id="action_module" model="ir.actions.act_window">
+    <field name="name">Modules</field>
+    <field name="res_model">school.module</field>
+    <field name="view_mode">list,form</field>
+  </record>
+  <record id="view_session_list" model="ir.ui.view">
+    <field name="name">school.session.list</field>
+    <field name="model">school.session</field>
+    <field name="arch" type="xml">
+      <list>
+        <field name="name" />
+        <field name="code" />
+        <field name="kind" />
+        <field name="module_id" />
+        <field name="teacher_id" />
+        <field name="track_id" />
+        <field name="start" />
+        <field name="stop" />
+        <field name="room" />
+        <field name="year_id" />
+        <field name="semester" />
+      </list>
+    </field>
+  </record>
+  <record id="view_session_form" model="ir.ui.view">
+    <field name="name">school.session.form</field>
+    <field name="model">school.session</field>
+    <field name="arch" type="xml">
+      <form>
+        <header>
+          <button name="action_calendar" type="object" string="Synchroniser Calendrier" groups="ensiasd_school.group_school_admin" />
+        </header>
+        <sheet>
+          <group>
+            <field name="name" />
+            <field name="code" />
+            <field name="kind" />
+            <field name="module_id" />
+            <field name="teacher_id" />
+            <field name="track_id" />
+            <field name="start" />
+            <field name="stop" />
+            <field name="room" />
+            <field name="calendar_id" groups="ensiasd_school.group_school_admin" />
+            <field name="year_id" />
+            <field name="semester" />
+          </group>
+        </sheet>
+      </form>
+    </field>
+  </record>
+  <record id="view_session_calendar" model="ir.ui.view">
+    <field name="name">school.session.calendar</field>
+    <field name="model">school.session</field>
+    <field name="arch" type="xml">
+      <calendar string="Planning scolaire" date_start="start" date_stop="stop" color="kind" create="false" quick_create="false">
+        <field name="name" />
+        <field name="room" />
+        <field name="teacher_id" />
+      </calendar>
+    </field>
+  </record>
+  <record id="action_session" model="ir.actions.act_window">
+    <field name="name">Planning</field>
+    <field name="res_model">school.session</field>
+    <field name="view_mode">list,form,calendar</field>
+  </record>
+  <record id="view_grade_list" model="ir.ui.view">
+    <field name="name">school.grade.list</field>
+    <field name="model">school.grade</field>
+    <field name="arch" type="xml">
+      <list decoration-success="status == 'validated'" decoration-danger="status == 'failed'" decoration-warning="status == 'retake_pending' or status == 'review'">
+        <field name="student_id" />
+        <field name="module_id" />
+        <field name="year_id" />
+        <field name="semester" />
+        <field name="normal_known" optional="hide" />
+        <field name="normal" invisible="not normal_known" />
+        <field name="note_retake" optional="hide" />
+        <field name="recalculated" optional="hide" invisible="not note_retake" />
+        <field name="final_known" optional="hide" />
+        <field name="final" invisible="not final_known" />
+        <field name="status" />
+      </list>
+    </field>
+  </record>
+  <record id="view_grade_form" model="ir.ui.view">
+    <field name="name">school.grade.form</field>
+    <field name="model">school.grade</field>
+    <field name="arch" type="xml">
+      <form>
+        <header>
+          <button name="action_prepare_evaluations" type="object" string="Préparer les évaluations" groups="ensiasd_school.group_school_admin,ensiasd_school.group_school_teacher" invisible="not enrollment_id" />
+          <button name="action_prepare_retake" type="object" string="Ouvrir / consulter rattrapage" groups="ensiasd_school.group_school_admin" invisible="not eligible or not enrollment_id" class="oe_highlight" />
+          <field name="status" widget="badge" />
+        </header>
+        <sheet>
+          <group>
+            <field name="enrollment_id" options="{'no_create': True}" />
+            <field name="student_id" options="{'no_create': True}" />
+            <field name="module_id" options="{'no_create': True}" />
+            <field name="year_id" />
+            <field name="semester" />
+          </group>
+          <group invisible="enrollment_id">
+            <field name="control" />
+            <field name="exam" />
+            <field name="final" />
+          </group>
+          <group invisible="not enrollment_id">
+            <group>
+              <field name="normal_known" />
+              <field name="normal" invisible="not normal_known" />
+              <field name="note_retake" />
+              <field name="recalculated" invisible="not note_retake" />
+              <field name="final_known" />
+              <field name="final" invisible="not final_known" />
+            </group>
+            <group>
+              <field name="eligible" />
+              <field name="blocked_absence" />
+              <field name="element_details" />
+            </group>
+          </group>
+          <notebook invisible="not enrollment_id">
+            <page string="Session normale">
+              <field name="evaluation_ids" readonly="1">
+                <list>
+                  <field name="assessment_id" />
+                  <field name="element_id" />
+                  <field name="presence" />
+                  <field name="score" />
+                </list>
+              </field>
+            </page>
+            <page string="Rattrapage">
+              <field name="retake_ids" readonly="1">
+                <list>
+                  <field name="grade_id" />
+                  <field name="year_id" />
+                </list>
+              </field>
+            </page>
+          </notebook>
+        </sheet>
+      </form>
+    </field>
+  </record>
+  <record id="action_grade" model="ir.actions.act_window">
+    <field name="name">Notes — Résultats modules</field>
+    <field name="res_model">school.grade</field>
+    <field name="view_mode">list,form</field>
+  </record>
+  <record id="view_course_list" model="ir.ui.view">
+    <field name="name">school.course.list</field>
+    <field name="model">school.course</field>
+    <field name="arch" type="xml">
+      <list>
+        <field name="name" />
+        <field name="module_id" />
+        <field name="published" />
+      </list>
+    </field>
+  </record>
+  <record id="view_course_form" model="ir.ui.view">
+    <field name="name">school.course.form</field>
+    <field name="model">school.course</field>
+    <field name="arch" type="xml">
+      <form>
+        <header>
+          <button name="action_generate" type="object" string="Générer le résumé IA" class="oe_highlight" groups="ensiasd_school.group_school_admin,ensiasd_school.group_school_teacher" />
+          <button name="action_publish" type="object" string="Publier après relecture" groups="ensiasd_school.group_school_admin,ensiasd_school.group_school_teacher" invisible="published" />
+        </header>
+        <sheet>
+          <group>
+            <field name="name" />
+            <field name="module_id" />
+            <field name="support" filename="filename" />
+            <field name="filename" invisible="1" />
+            <field name="summary" />
+            <field name="model_name" />
+            <field name="generated_at" />
+            <field name="published" readonly="1" />
+          </group>
+        </sheet>
+      </form>
+    </field>
+  </record>
+  <record id="action_course" model="ir.actions.act_window">
+    <field name="name">Cours et résumés IA</field>
+    <field name="res_model">school.course</field>
+    <field name="view_mode">list,form</field>
+  </record>
+  <menuitem id="menu_root" name="ENSIASD" sequence="5" groups="ensiasd_school.group_school_admin,ensiasd_school.group_school_teacher,ensiasd_school.group_school_student" />
+  <menuitem id="menu_track" name="Filières" parent="menu_root" action="action_track" sequence="10" />
+  <menuitem id="menu_teacher" name="Professeurs" parent="menu_root" action="action_teacher" sequence="20" />
+  <menuitem id="menu_student" name="Étudiants" parent="menu_root" action="action_student" sequence="30" />
+  <menuitem id="menu_module" name="Modules" parent="menu_root" action="action_module" sequence="40" />
+  <menuitem id="menu_session" name="Planning" parent="menu_root" action="action_session" sequence="50" />
+  <menuitem id="menu_grade" name="Notes / modules" parent="menu_root" action="action_grade" sequence="60" />
+  <menuitem id="menu_course" name="Cours et résumés IA" parent="menu_root" action="action_course" sequence="99" />
+</odoo>

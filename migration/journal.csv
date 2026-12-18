@@ -1,0 +1,40 @@
+﻿fichier,ligne_excel,statut,motif
+01_etudiants,2,CORRIGÉ,Normalisation ou recalcul : email
+01_etudiants,3,AVERTISSEMENT,Téléphone facultatif manquant : laissé vide
+01_etudiants,32,REJETÉ,Doublon
+02_professeurs,10,REJETÉ,Doublon
+04_horaires,2,CORRIGÉ,"Normalisation ou recalcul : start, stop"
+04_horaires,3,CORRIGÉ,"Normalisation ou recalcul : start, stop"
+04_horaires,4,CORRIGÉ,"Normalisation ou recalcul : start, stop"
+04_horaires,5,CORRIGÉ,"Normalisation ou recalcul : start, stop"
+04_horaires,6,CORRIGÉ,"Normalisation ou recalcul : start, stop"
+04_horaires,7,CORRIGÉ,"Normalisation ou recalcul : start, stop"
+04_horaires,8,CORRIGÉ,"Normalisation ou recalcul : start, stop"
+04_horaires,9,CORRIGÉ,"Normalisation ou recalcul : start, stop"
+04_horaires,10,CORRIGÉ,"Normalisation ou recalcul : start, stop"
+04_horaires,11,CORRIGÉ,"Normalisation ou recalcul : start, stop"
+05_controles,2,CORRIGÉ,"Normalisation ou recalcul : start, stop"
+05_controles,3,CORRIGÉ,"Normalisation ou recalcul : start, stop"
+05_controles,4,CORRIGÉ,"Normalisation ou recalcul : start, stop"
+05_controles,5,CORRIGÉ,"Normalisation ou recalcul : start, stop"
+05_controles,6,CORRIGÉ,"Normalisation ou recalcul : start, stop"
+05_controles,7,CORRIGÉ,"Normalisation ou recalcul : start, stop"
+05_controles,8,CORRIGÉ,"Normalisation ou recalcul : start, stop"
+05_controles,9,CORRIGÉ,"Normalisation ou recalcul : start, stop"
+05_controles,10,CORRIGÉ,"Normalisation ou recalcul : start, stop"
+05_controles,11,CORRIGÉ,"Normalisation ou recalcul : start, stop"
+06_examens,2,CORRIGÉ,"Normalisation ou recalcul : start, stop"
+06_examens,3,CORRIGÉ,"Normalisation ou recalcul : start, stop"
+06_examens,4,CORRIGÉ,"Normalisation ou recalcul : start, stop"
+06_examens,5,CORRIGÉ,"Normalisation ou recalcul : start, stop"
+06_examens,6,CORRIGÉ,"Normalisation ou recalcul : start, stop"
+06_examens,7,CORRIGÉ,"Normalisation ou recalcul : start, stop"
+06_examens,8,CORRIGÉ,"Normalisation ou recalcul : start, stop"
+06_examens,9,CORRIGÉ,"Normalisation ou recalcul : start, stop"
+06_examens,10,CORRIGÉ,"Normalisation ou recalcul : start, stop"
+06_examens,11,CORRIGÉ,"Normalisation ou recalcul : start, stop"
+07_notes,2,CORRIGÉ,Normalisation ou recalcul : control
+07_notes,3,CORRIGÉ,Normalisation ou recalcul : final
+07_notes,152,REJETÉ,Doublon
+07_notes,153,REJETÉ,Référence inconnue
+07_notes,154,REJETÉ,Note hors plage

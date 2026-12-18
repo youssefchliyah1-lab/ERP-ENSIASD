@@ -1,0 +1,254 @@
+<odoo>
+  <record id="rule_track_admin" model="ir.rule">
+    <field name="name">track / admin</field>
+    <field name="model_id" ref="model_school_track" />
+    <field name="groups" eval="[(4, ref('group_school_admin'))]" />
+    <field name="domain_force">[(1, "=", 1)]</field>
+  </record>
+  <record id="rule_track_student" model="ir.rule">
+    <field name="name">track / student</field>
+    <field name="model_id" ref="model_school_track" />
+    <field name="groups" eval="[(4, ref('group_school_student'))]" />
+    <field name="domain_force">[('student_ids.user_id','=',user.id)]</field>
+  </record>
+  <record id="rule_track_teacher" model="ir.rule">
+    <field name="name">track / teacher</field>
+    <field name="model_id" ref="model_school_track" />
+    <field name="groups" eval="[(4, ref('group_school_teacher'))]" />
+    <field name="domain_force">[('module_ids.teacher_id.user_id','=',user.id)]</field>
+  </record>
+  <record id="rule_teacher_admin" model="ir.rule">
+    <field name="name">teacher / admin</field>
+    <field name="model_id" ref="model_school_teacher" />
+    <field name="groups" eval="[(4, ref('group_school_admin'))]" />
+    <field name="domain_force">[(1, "=", 1)]</field>
+  </record>
+  <record id="rule_teacher_student" model="ir.rule">
+    <field name="name">teacher / student</field>
+    <field name="model_id" ref="model_school_teacher" />
+    <field name="groups" eval="[(4, ref('group_school_student'))]" />
+    <field name="domain_force">[('module_ids.track_id.student_ids.user_id','=',user.id)]</field>
+  </record>
+  <record id="rule_teacher_teacher" model="ir.rule">
+    <field name="name">teacher / teacher</field>
+    <field name="model_id" ref="model_school_teacher" />
+    <field name="groups" eval="[(4, ref('group_school_teacher'))]" />
+    <field name="domain_force">[(1, "=", 1)]</field>
+  </record>
+  <record id="rule_student_admin" model="ir.rule">
+    <field name="name">student / admin</field>
+    <field name="model_id" ref="model_school_student" />
+    <field name="groups" eval="[(4, ref('group_school_admin'))]" />
+    <field name="domain_force">[(1, "=", 1)]</field>
+  </record>
+  <record id="rule_student_student" model="ir.rule">
+    <field name="name">student / student</field>
+    <field name="model_id" ref="model_school_student" />
+    <field name="groups" eval="[(4, ref('group_school_student'))]" />
+    <field name="domain_force">[('user_id','=',user.id)]</field>
+  </record>
+  <record id="rule_student_teacher" model="ir.rule">
+    <field name="name">student / teacher</field>
+    <field name="model_id" ref="model_school_student" />
+    <field name="groups" eval="[(4, ref('group_school_teacher'))]" />
+    <field name="domain_force">[('track_id.module_ids.teacher_id.user_id','=',user.id)]</field>
+  </record>
+  <record id="rule_module_admin" model="ir.rule">
+    <field name="name">module / admin</field>
+    <field name="model_id" ref="model_school_module" />
+    <field name="groups" eval="[(4, ref('group_school_admin'))]" />
+    <field name="domain_force">[(1, "=", 1)]</field>
+  </record>
+  <record id="rule_module_student" model="ir.rule">
+    <field name="name">module / student</field>
+    <field name="model_id" ref="model_school_module" />
+    <field name="groups" eval="[(4, ref('group_school_student'))]" />
+    <field name="domain_force">[('track_id.student_ids.user_id','=',user.id)]</field>
+  </record>
+  <record id="rule_module_teacher" model="ir.rule">
+    <field name="name">module / teacher</field>
+    <field name="model_id" ref="model_school_module" />
+    <field name="groups" eval="[(4, ref('group_school_teacher'))]" />
+    <field name="domain_force">[('teacher_id.user_id','=',user.id)]</field>
+  </record>
+  <record id="rule_session_admin" model="ir.rule">
+    <field name="name">session / admin</field>
+    <field name="model_id" ref="model_school_session" />
+    <field name="groups" eval="[(4, ref('group_school_admin'))]" />
+    <field name="domain_force">[(1, "=", 1)]</field>
+  </record>
+  <record id="rule_session_student" model="ir.rule">
+    <field name="name">session / student</field>
+    <field name="model_id" ref="model_school_session" />
+    <field name="groups" eval="[(4, ref('group_school_student'))]" />
+    <field name="domain_force">[('track_id.student_ids.user_id','=',user.id)]</field>
+  </record>
+  <record id="rule_session_teacher" model="ir.rule">
+    <field name="name">session / teacher</field>
+    <field name="model_id" ref="model_school_session" />
+    <field name="groups" eval="[(4, ref('group_school_teacher'))]" />
+    <field name="domain_force">['|',('teacher_id.user_id','=',user.id),('module_id.teacher_id.user_id','=',user.id)]</field>
+  </record>
+  <record id="rule_grade_admin" model="ir.rule">
+    <field name="name">grade / admin</field>
+    <field name="model_id" ref="model_school_grade" />
+    <field name="groups" eval="[(4, ref('group_school_admin'))]" />
+    <field name="domain_force">[(1, "=", 1)]</field>
+  </record>
+  <record id="rule_grade_student" model="ir.rule">
+    <field name="name">grade / student</field>
+    <field name="model_id" ref="model_school_grade" />
+    <field name="groups" eval="[(4, ref('group_school_student'))]" />
+    <field name="domain_force">[('student_id.user_id','=',user.id)]</field>
+  </record>
+  <record id="rule_grade_teacher" model="ir.rule">
+    <field name="name">grade / teacher</field>
+    <field name="model_id" ref="model_school_grade" />
+    <field name="groups" eval="[(4, ref('group_school_teacher'))]" />
+    <field name="domain_force">[('module_id.teacher_id.user_id','=',user.id)]</field>
+  </record>
+  <record id="rule_course_admin" model="ir.rule">
+    <field name="name">course / admin</field>
+    <field name="model_id" ref="model_school_course" />
+    <field name="groups" eval="[(4, ref('group_school_admin'))]" />
+    <field name="domain_force">[(1, "=", 1)]</field>
+  </record>
+  <record id="rule_course_student" model="ir.rule">
+    <field name="name">course / student</field>
+    <field name="model_id" ref="model_school_course" />
+    <field name="groups" eval="[(4, ref('group_school_student'))]" />
+    <field name="domain_force">[('module_id.track_id.student_ids.user_id','=',user.id),('published','=',True)]</field>
+  </record>
+  <record id="rule_course_teacher" model="ir.rule">
+    <field name="name">course / teacher</field>
+    <field name="model_id" ref="model_school_course" />
+    <field name="groups" eval="[(4, ref('group_school_teacher'))]" />
+    <field name="domain_force">[('module_id.teacher_id.user_id','=',user.id)]</field>
+  </record>
+  <record id="rule_academic_year_admin" model="ir.rule">
+    <field name="name">academic_year / admin</field>
+    <field name="model_id" ref="model_school_academic_year" />
+    <field name="groups" eval="[(4, ref('group_school_admin'))]" />
+    <field name="domain_force">[(1, "=", 1)]</field>
+  </record>
+  <record id="rule_academic_year_teacher" model="ir.rule">
+    <field name="name">academic_year / teacher</field>
+    <field name="model_id" ref="model_school_academic_year" />
+    <field name="groups" eval="[(4, ref('group_school_teacher'))]" />
+    <field name="domain_force">[(1, "=", 1)]</field>
+  </record>
+  <record id="rule_academic_year_student" model="ir.rule">
+    <field name="name">academic_year / student</field>
+    <field name="model_id" ref="model_school_academic_year" />
+    <field name="groups" eval="[(4, ref('group_school_student'))]" />
+    <field name="domain_force">[('enrollment_ids.student_id.user_id','=',user.id)]</field>
+  </record>
+  <record id="rule_enrollment_admin" model="ir.rule">
+    <field name="name">enrollment / admin</field>
+    <field name="model_id" ref="model_school_enrollment" />
+    <field name="groups" eval="[(4, ref('group_school_admin'))]" />
+    <field name="domain_force">[(1, "=", 1)]</field>
+  </record>
+  <record id="rule_enrollment_teacher" model="ir.rule">
+    <field name="name">enrollment / teacher</field>
+    <field name="model_id" ref="model_school_enrollment" />
+    <field name="groups" eval="[(4, ref('group_school_teacher'))]" />
+    <field name="domain_force">[('track_id.module_ids.teacher_id.user_id','=',user.id)]</field>
+  </record>
+  <record id="rule_enrollment_student" model="ir.rule">
+    <field name="name">enrollment / student</field>
+    <field name="model_id" ref="model_school_enrollment" />
+    <field name="groups" eval="[(4, ref('group_school_student'))]" />
+    <field name="domain_force">[('student_id.user_id','=',user.id)]</field>
+  </record>
+  <record id="rule_element_admin" model="ir.rule">
+    <field name="name">element / admin</field>
+    <field name="model_id" ref="model_school_element" />
+    <field name="groups" eval="[(4, ref('group_school_admin'))]" />
+    <field name="domain_force">[(1, "=", 1)]</field>
+  </record>
+  <record id="rule_element_teacher" model="ir.rule">
+    <field name="name">element / teacher</field>
+    <field name="model_id" ref="model_school_element" />
+    <field name="groups" eval="[(4, ref('group_school_teacher'))]" />
+    <field name="domain_force">[('module_id.teacher_id.user_id','=',user.id)]</field>
+  </record>
+  <record id="rule_element_student" model="ir.rule">
+    <field name="name">element / student</field>
+    <field name="model_id" ref="model_school_element" />
+    <field name="groups" eval="[(4, ref('group_school_student'))]" />
+    <field name="domain_force">[('module_id.track_id.student_ids.user_id','=',user.id)]</field>
+  </record>
+  <record id="rule_assessment_admin" model="ir.rule">
+    <field name="name">assessment / admin</field>
+    <field name="model_id" ref="model_school_assessment" />
+    <field name="groups" eval="[(4, ref('group_school_admin'))]" />
+    <field name="domain_force">[(1, "=", 1)]</field>
+  </record>
+  <record id="rule_assessment_teacher" model="ir.rule">
+    <field name="name">assessment / teacher</field>
+    <field name="model_id" ref="model_school_assessment" />
+    <field name="groups" eval="[(4, ref('group_school_teacher'))]" />
+    <field name="domain_force">[('module_id.teacher_id.user_id','=',user.id)]</field>
+  </record>
+  <record id="rule_assessment_student" model="ir.rule">
+    <field name="name">assessment / student</field>
+    <field name="model_id" ref="model_school_assessment" />
+    <field name="groups" eval="[(4, ref('group_school_student'))]" />
+    <field name="domain_force">[('module_id.track_id.student_ids.user_id','=',user.id)]</field>
+  </record>
+  <record id="rule_evaluation_admin" model="ir.rule">
+    <field name="name">evaluation / admin</field>
+    <field name="model_id" ref="model_school_evaluation" />
+    <field name="groups" eval="[(4, ref('group_school_admin'))]" />
+    <field name="domain_force">[(1, "=", 1)]</field>
+  </record>
+  <record id="rule_evaluation_teacher" model="ir.rule">
+    <field name="name">evaluation / teacher</field>
+    <field name="model_id" ref="model_school_evaluation" />
+    <field name="groups" eval="[(4, ref('group_school_teacher'))]" />
+    <field name="domain_force">[('module_id.teacher_id.user_id','=',user.id)]</field>
+  </record>
+  <record id="rule_evaluation_student" model="ir.rule">
+    <field name="name">evaluation / student</field>
+    <field name="model_id" ref="model_school_evaluation" />
+    <field name="groups" eval="[(4, ref('group_school_student'))]" />
+    <field name="domain_force">[('student_id.user_id','=',user.id)]</field>
+  </record>
+  <record id="rule_retake_admin" model="ir.rule">
+    <field name="name">retake / admin</field>
+    <field name="model_id" ref="model_school_retake" />
+    <field name="groups" eval="[(4, ref('group_school_admin'))]" />
+    <field name="domain_force">[(1, "=", 1)]</field>
+  </record>
+  <record id="rule_retake_teacher" model="ir.rule">
+    <field name="name">retake / teacher</field>
+    <field name="model_id" ref="model_school_retake" />
+    <field name="groups" eval="[(4, ref('group_school_teacher'))]" />
+    <field name="domain_force">[('module_id.teacher_id.user_id','=',user.id)]</field>
+  </record>
+  <record id="rule_retake_student" model="ir.rule">
+    <field name="name">retake / student</field>
+    <field name="model_id" ref="model_school_retake" />
+    <field name="groups" eval="[(4, ref('group_school_student'))]" />
+    <field name="domain_force">[('student_id.user_id','=',user.id)]</field>
+  </record>
+  <record id="rule_retake_line_admin" model="ir.rule">
+    <field name="name">retake_line / admin</field>
+    <field name="model_id" ref="model_school_retake_line" />
+    <field name="groups" eval="[(4, ref('group_school_admin'))]" />
+    <field name="domain_force">[(1, "=", 1)]</field>
+  </record>
+  <record id="rule_retake_line_teacher" model="ir.rule">
+    <field name="name">retake_line / teacher</field>
+    <field name="model_id" ref="model_school_retake_line" />
+    <field name="groups" eval="[(4, ref('group_school_teacher'))]" />
+    <field name="domain_force">[('retake_id.module_id.teacher_id.user_id','=',user.id)]</field>
+  </record>
+  <record id="rule_retake_line_student" model="ir.rule">
+    <field name="name">retake_line / student</field>
+    <field name="model_id" ref="model_school_retake_line" />
+    <field name="groups" eval="[(4, ref('group_school_student'))]" />
+    <field name="domain_force">[('retake_id.student_id.user_id','=',user.id)]</field>
+  </record>
+</odoo>

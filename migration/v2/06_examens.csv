@@ -1,0 +1,61 @@
+﻿code,name,module,teacher,start,stop,room,session
+X01,Examen ERP,M01,P01,2026-12-21 09:00:00,2026-12-21 11:00:00,S01,normal
+R01,Rattrapage ERP,M01,P01,2027-01-18 09:00:00,2027-01-18 11:00:00,S01,retake
+X02,Examen Gouvernance SI,M02,P02,2026-12-21 12:00:00,2026-12-21 14:00:00,S02,normal
+R02,Rattrapage Gouvernance SI,M02,P02,2027-01-18 12:00:00,2027-01-18 14:00:00,S02,retake
+X03,Examen Bases de données,M03,P03,2026-12-22 09:00:00,2026-12-22 11:00:00,S01,normal
+R03,Rattrapage Bases de données,M03,P03,2027-01-19 09:00:00,2027-01-19 11:00:00,S01,retake
+X04,Examen Réseaux,M04,P04,2026-12-22 12:00:00,2026-12-22 14:00:00,S02,normal
+R04,Rattrapage Réseaux,M04,P04,2027-01-19 12:00:00,2027-01-19 14:00:00,S02,retake
+X05,Examen Gestion de projet,M05,P05,2026-12-23 09:00:00,2026-12-23 11:00:00,S01,normal
+R05,Rattrapage Gestion de projet,M05,P05,2027-01-20 09:00:00,2027-01-20 11:00:00,S01,retake
+X06,Examen Python,M06,P06,2026-12-23 12:00:00,2026-12-23 14:00:00,S02,normal
+R06,Rattrapage Python,M06,P06,2027-01-20 12:00:00,2027-01-20 14:00:00,S02,retake
+X07,Examen Statistiques,M07,P07,2026-12-24 09:00:00,2026-12-24 11:00:00,S01,normal
+R07,Rattrapage Statistiques,M07,P07,2027-01-21 09:00:00,2027-01-21 11:00:00,S01,retake
+X08,Examen Machine Learning,M08,P08,2026-12-24 12:00:00,2026-12-24 14:00:00,S02,normal
+R08,Rattrapage Machine Learning,M08,P08,2027-01-21 12:00:00,2027-01-21 14:00:00,S02,retake
+X09,Examen Data Engineering,M09,P01,2026-12-25 09:00:00,2026-12-25 11:00:00,S01,normal
+R09,Rattrapage Data Engineering,M09,P01,2027-01-22 09:00:00,2027-01-22 11:00:00,S01,retake
+X10,Examen Visualisation,M10,P02,2026-12-25 12:00:00,2026-12-25 14:00:00,S02,normal
+R10,Rattrapage Visualisation,M10,P02,2027-01-22 12:00:00,2027-01-22 14:00:00,S02,retake
+X11,Examen Audit SI,M11,P03,2027-05-15 09:00:00,2027-05-15 11:00:00,S01,normal
+R11,Rattrapage Audit SI,M11,P03,2027-06-12 09:00:00,2027-06-12 11:00:00,S01,retake
+X12,Examen ERP avancé,M12,P04,2027-05-15 12:00:00,2027-05-15 14:00:00,S02,normal
+R12,Rattrapage ERP avancé,M12,P04,2027-06-12 12:00:00,2027-06-12 14:00:00,S02,retake
+X13,Examen Urbanisation SI,M13,P05,2027-05-16 09:00:00,2027-05-16 11:00:00,S01,normal
+R13,Rattrapage Urbanisation SI,M13,P05,2027-06-13 09:00:00,2027-06-13 11:00:00,S01,retake
+X14,Examen Cybersécurité,M14,P06,2027-05-16 12:00:00,2027-05-16 14:00:00,S02,normal
+R14,Rattrapage Cybersécurité,M14,P06,2027-06-13 12:00:00,2027-06-13 14:00:00,S02,retake
+X15,Examen Gestion des services IT,M15,P07,2027-05-17 09:00:00,2027-05-17 11:00:00,S01,normal
+R15,Rattrapage Gestion des services IT,M15,P07,2027-06-14 09:00:00,2027-06-14 11:00:00,S01,retake
+X16,Examen Data Mining,M16,P08,2027-05-17 12:00:00,2027-05-17 14:00:00,S02,normal
+R16,Rattrapage Data Mining,M16,P08,2027-06-14 12:00:00,2027-06-14 14:00:00,S02,retake
+X17,Examen Deep Learning,M17,P01,2027-05-18 09:00:00,2027-05-18 11:00:00,S01,normal
+R17,Rattrapage Deep Learning,M17,P01,2027-06-15 09:00:00,2027-06-15 11:00:00,S01,retake
+X18,Examen Cloud Data,M18,P02,2027-05-18 12:00:00,2027-05-18 14:00:00,S02,normal
+R18,Rattrapage Cloud Data,M18,P02,2027-06-15 12:00:00,2027-06-15 14:00:00,S02,retake
+X19,Examen Bases NoSQL,M19,P03,2027-05-19 09:00:00,2027-05-19 11:00:00,S01,normal
+R19,Rattrapage Bases NoSQL,M19,P03,2027-06-16 09:00:00,2027-06-16 11:00:00,S01,retake
+X20,Examen BI,M20,P04,2027-05-19 12:00:00,2027-05-19 14:00:00,S02,normal
+R20,Rattrapage BI,M20,P04,2027-06-16 12:00:00,2027-06-16 14:00:00,S02,retake
+X21,Examen Gouvernance avancée,M21,P05,2026-12-31 09:00:00,2026-12-31 11:00:00,S01,normal
+R21,Rattrapage Gouvernance avancée,M21,P05,2027-01-28 09:00:00,2027-01-28 11:00:00,S01,retake
+X22,Examen Architecture entreprise,M22,P06,2026-12-31 12:00:00,2026-12-31 14:00:00,S02,normal
+R22,Rattrapage Architecture entreprise,M22,P06,2027-01-28 12:00:00,2027-01-28 14:00:00,S02,retake
+X23,Examen Pilotage SI,M23,P07,2027-01-01 09:00:00,2027-01-01 11:00:00,S01,normal
+R23,Rattrapage Pilotage SI,M23,P07,2027-01-29 09:00:00,2027-01-29 11:00:00,S01,retake
+X24,Examen Sécurité SI,M24,P08,2027-01-01 12:00:00,2027-01-01 14:00:00,S02,normal
+R24,Rattrapage Sécurité SI,M24,P08,2027-01-29 12:00:00,2027-01-29 14:00:00,S02,retake
+X25,Examen Transformation digitale,M25,P01,2027-01-02 09:00:00,2027-01-02 11:00:00,S01,normal
+R25,Rattrapage Transformation digitale,M25,P01,2027-01-30 09:00:00,2027-01-30 11:00:00,S01,retake
+X26,Examen MLOps,M26,P02,2027-01-02 12:00:00,2027-01-02 14:00:00,S02,normal
+R26,Rattrapage MLOps,M26,P02,2027-01-30 12:00:00,2027-01-30 14:00:00,S02,retake
+X27,Examen Data Governance,M27,P03,2027-01-03 09:00:00,2027-01-03 11:00:00,S01,normal
+R27,Rattrapage Data Governance,M27,P03,2027-01-31 09:00:00,2027-01-31 11:00:00,S01,retake
+X28,Examen IA générative,M28,P04,2027-01-03 12:00:00,2027-01-03 14:00:00,S02,normal
+R28,Rattrapage IA générative,M28,P04,2027-01-31 12:00:00,2027-01-31 14:00:00,S02,retake
+X29,Examen Big Data,M29,P05,2027-01-04 09:00:00,2027-01-04 11:00:00,S01,normal
+R29,Rattrapage Big Data,M29,P05,2027-02-01 09:00:00,2027-02-01 11:00:00,S01,retake
+X30,Examen Analytique avancée,M30,P06,2027-01-04 12:00:00,2027-01-04 14:00:00,S02,normal
+R30,Rattrapage Analytique avancée,M30,P06,2027-02-01 12:00:00,2027-02-01 14:00:00,S02,retake

@@ -1,0 +1,9 @@
+﻿code,name,email,phone,modules
+P01,Pr. Alaoui,p01@example.com,0500000001,"M01,M09,M17,M25"
+P02,Pr. Bennani,p02@example.com,0500000002,"M02,M10,M18,M26"
+P03,Pr. El Fassi,p03@example.com,0500000003,"M03,M11,M19,M27"
+P04,Pr. Amrani,p04@example.com,0500000004,"M04,M12,M20,M28"
+P05,Pr. Idrissi,p05@example.com,0500000005,"M05,M13,M21,M29"
+P06,Pr. Tazi,p06@example.com,0500000006,"M06,M14,M22,M30"
+P07,Pr. Berrada,p07@example.com,0500000007,"M07,M15,M23"
+P08,Pr. Mansouri,p08@example.com,0500000008,"M08,M16,M24"

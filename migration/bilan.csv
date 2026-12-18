@@ -1,0 +1,8 @@
+﻿fichier,brut,valide,rejeté
+01_etudiants,31,30,1
+02_professeurs,9,8,1
+03_modules_filieres,10,10,0
+04_horaires,10,10,0
+05_controles,10,10,0
+06_examens,10,10,0
+07_notes,153,150,3

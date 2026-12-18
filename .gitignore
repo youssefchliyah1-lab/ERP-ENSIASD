@@ -1,0 +1,31 @@
+# Configuration confidentielle
+.env
+.env.*
+!.env.example
+
+# Environnement Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Sauvegardes et exports de bases
+*.zip
+*.dump
+*.backup
+*.sql
+backups/
+sauvegardes/
+filestore/
+
+# Journaux
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Fichiers temporaires
+Thumbs.db
+.DS_Store
+~$*

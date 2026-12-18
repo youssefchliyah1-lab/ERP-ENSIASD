@@ -1,0 +1,31 @@
+﻿code,name,email,phone,track
+E001,Amine Alaoui,e001@example.com,0600000001,F01
+E002,Salma Bennani,e002@example.com,,F01
+E003,Yassine El Fassi,e003@example.com,0600000003,F01
+E004,Aya Amrani,e004@example.com,0600000004,F01
+E005,Mehdi Idrissi,e005@example.com,0600000005,F01
+E006,Imane Tazi,e006@example.com,0600000006,F01
+E007,Omar Berrada,e007@example.com,0600000007,F01
+E008,Sara Mansouri,e008@example.com,0600000008,F01
+E009,Hamza Raji,e009@example.com,0600000009,F01
+E010,Nour Saidi,e010@example.com,0600000010,F01
+E011,Anas Kettani,e011@example.com,0600000011,F01
+E012,Lina Naciri,e012@example.com,0600000012,F01
+E013,Adam Ziani,e013@example.com,0600000013,F01
+E014,Meryem Sabri,e014@example.com,0600000014,F01
+E015,Ilyas Jabri,e015@example.com,0600000015,F01
+E016,Amine Amrani,e016@example.com,0600000016,F02
+E017,Salma Idrissi,e017@example.com,0600000017,F02
+E018,Yassine Tazi,e018@example.com,0600000018,F02
+E019,Aya Berrada,e019@example.com,0600000019,F02
+E020,Mehdi Mansouri,e020@example.com,0600000020,F02
+E021,Imane Raji,e021@example.com,0600000021,F02
+E022,Omar Saidi,e022@example.com,0600000022,F02
+E023,Sara Kettani,e023@example.com,0600000023,F02
+E024,Hamza Naciri,e024@example.com,0600000024,F02
+E025,Nour Ziani,e025@example.com,0600000025,F02
+E026,Anas Sabri,e026@example.com,0600000026,F02
+E027,Lina Jabri,e027@example.com,0600000027,F02
+E028,Adam Alaoui,e028@example.com,0600000028,F02
+E029,Meryem Bennani,e029@example.com,0600000029,F02
+E030,Ilyas El Fassi,e030@example.com,0600000030,F02

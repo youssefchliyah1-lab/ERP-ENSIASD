@@ -1,0 +1,1672 @@
+{
+  "01_etudiants": [
+    {
+      "code": "E001",
+      "name": "Amine Alaoui",
+      "email": "e001@example.com",
+      "phone": "0600000001",
+      "track": "F01"
+    },
+    {
+      "code": "E002",
+      "name": "Salma Bennani",
+      "email": "e002@example.com",
+      "phone": null,
+      "track": "F01"
+    },
+    {
+      "code": "E003",
+      "name": "Yassine El Fassi",
+      "email": "e003@example.com",
+      "phone": "0600000003",
+      "track": "F01"
+    },
+    {
+      "code": "E004",
+      "name": "Aya Amrani",
+      "email": "e004@example.com",
+      "phone": "0600000004",
+      "track": "F01"
+    },
+    {
+      "code": "E005",
+      "name": "Mehdi Idrissi",
+      "email": "e005@example.com",
+      "phone": "0600000005",
+      "track": "F01"
+    },
+    {
+      "code": "E006",
+      "name": "Imane Tazi",
+      "email": "e006@example.com",
+      "phone": "0600000006",
+      "track": "F01"
+    },
+    {
+      "code": "E007",
+      "name": "Omar Berrada",
+      "email": "e007@example.com",
+      "phone": "0600000007",
+      "track": "F01"
+    },
+    {
+      "code": "E008",
+      "name": "Sara Mansouri",
+      "email": "e008@example.com",
+      "phone": "0600000008",
+      "track": "F01"
+    },
+    {
+      "code": "E009",
+      "name": "Hamza Raji",
+      "email": "e009@example.com",
+      "phone": "0600000009",
+      "track": "F01"
+    },
+    {
+      "code": "E010",
+      "name": "Nour Saidi",
+      "email": "e010@example.com",
+      "phone": "0600000010",
+      "track": "F01"
+    },
+    {
+      "code": "E011",
+      "name": "Anas Kettani",
+      "email": "e011@example.com",
+      "phone": "0600000011",
+      "track": "F01"
+    },
+    {
+      "code": "E012",
+      "name": "Lina Naciri",
+      "email": "e012@example.com",
+      "phone": "0600000012",
+      "track": "F01"
+    },
+    {
+      "code": "E013",
+      "name": "Adam Ziani",
+      "email": "e013@example.com",
+      "phone": "0600000013",
+      "track": "F01"
+    },
+    {
+      "code": "E014",
+      "name": "Meryem Sabri",
+      "email": "e014@example.com",
+      "phone": "0600000014",
+      "track": "F01"
+    },
+    {
+      "code": "E015",
+      "name": "Ilyas Jabri",
+      "email": "e015@example.com",
+      "phone": "0600000015",
+      "track": "F01"
+    },
+    {
+      "code": "E016",
+      "name": "Amine Amrani",
+      "email": "e016@example.com",
+      "phone": "0600000016",
+      "track": "F02"
+    },
+    {
+      "code": "E017",
+      "name": "Salma Idrissi",
+      "email": "e017@example.com",
+      "phone": "0600000017",
+      "track": "F02"
+    },
+    {
+      "code": "E018",
+      "name": "Yassine Tazi",
+      "email": "e018@example.com",
+      "phone": "0600000018",
+      "track": "F02"
+    },
+    {
+      "code": "E019",
+      "name": "Aya Berrada",
+      "email": "e019@example.com",
+      "phone": "0600000019",
+      "track": "F02"
+    },
+    {
+      "code": "E020",
+      "name": "Mehdi Mansouri",
+      "email": "e020@example.com",
+      "phone": "0600000020",
+      "track": "F02"
+    },
+    {
+      "code": "E021",
+      "name": "Imane Raji",
+      "email": "e021@example.com",
+      "phone": "0600000021",
+      "track": "F02"
+    },
+    {
+      "code": "E022",
+      "name": "Omar Saidi",
+      "email": "e022@example.com",
+      "phone": "0600000022",
+      "track": "F02"
+    },
+    {
+      "code": "E023",
+      "name": "Sara Kettani",
+      "email": "e023@example.com",
+      "phone": "0600000023",
+      "track": "F02"
+    },
+    {
+      "code": "E024",
+      "name": "Hamza Naciri",
+      "email": "e024@example.com",
+      "phone": "0600000024",
+      "track": "F02"
+    },
+    {
+      "code": "E025",
+      "name": "Nour Ziani",
+      "email": "e025@example.com",
+      "phone": "0600000025",
+      "track": "F02"
+    },
+    {
+      "code": "E026",
+      "name": "Anas Sabri",
+      "email": "e026@example.com",
+      "phone": "0600000026",
+      "track": "F02"
+    },
+    {
+      "code": "E027",
+      "name": "Lina Jabri",
+      "email": "e027@example.com",
+      "phone": "0600000027",
+      "track": "F02"
+    },
+    {
+      "code": "E028",
+      "name": "Adam Alaoui",
+      "email": "e028@example.com",
+      "phone": "0600000028",
+      "track": "F02"
+    },
+    {
+      "code": "E029",
+      "name": "Meryem Bennani",
+      "email": "e029@example.com",
+      "phone": "0600000029",
+      "track": "F02"
+    },
+    {
+      "code": "E030",
+      "name": "Ilyas El Fassi",
+      "email": "e030@example.com",
+      "phone": "0600000030",
+      "track": "F02"
+    }
+  ],
+  "02_professeurs": [
+    {
+      "code": "P01",
+      "name": "Pr. Alaoui",
+      "email": "p01@example.com",
+      "phone": "0500000001",
+      "modules": "M01,M09"
+    },
+    {
+      "code": "P02",
+      "name": "Pr. Bennani",
+      "email": "p02@example.com",
+      "phone": "0500000002",
+      "modules": "M02,M10"
+    },
+    {
+      "code": "P03",
+      "name": "Pr. El Fassi",
+      "email": "p03@example.com",
+      "phone": "0500000003",
+      "modules": "M03"
+    },
+    {
+      "code": "P04",
+      "name": "Pr. Amrani",
+      "email": "p04@example.com",
+      "phone": "0500000004",
+      "modules": "M04"
+    },
+    {
+      "code": "P05",
+      "name": "Pr. Idrissi",
+      "email": "p05@example.com",
+      "phone": "0500000005",
+      "modules": "M05"
+    },
+    {
+      "code": "P06",
+      "name": "Pr. Tazi",
+      "email": "p06@example.com",
+      "phone": "0500000006",
+      "modules": "M06"
+    },
+    {
+      "code": "P07",
+      "name": "Pr. Berrada",
+      "email": "p07@example.com",
+      "phone": "0500000007",
+      "modules": "M07"
+    },
+    {
+      "code": "P08",
+      "name": "Pr. Mansouri",
+      "email": "p08@example.com",
+      "phone": "0500000008",
+      "modules": "M08"
+    }
+  ],
+  "03_modules_filieres": [
+    {
+      "code": "M01",
+      "name": "ERP",
+      "track": "F01",
+      "track_name": "MGSI",
+      "teacher": "P01"
+    },
+    {
+      "code": "M02",
+      "name": "Gouvernance SI",
+      "track": "F01",
+      "track_name": "MGSI",
+      "teacher": "P02"
+    },
+    {
+      "code": "M03",
+      "name": "Bases de données",
+      "track": "F01",
+      "track_name": "MGSI",
+      "teacher": "P03"
+    },
+    {
+      "code": "M04",
+      "name": "Réseaux",
+      "track": "F01",
+      "track_name": "MGSI",
+      "teacher": "P04"
+    },
+    {
+      "code": "M05",
+      "name": "Gestion de projet",
+      "track": "F01",
+      "track_name": "MGSI",
+      "teacher": "P05"
+    },
+    {
+      "code": "M06",
+      "name": "Python",
+      "track": "F02",
+      "track_name": "Filière Data (fictive)",
+      "teacher": "P06"
+    },
+    {
+      "code": "M07",
+      "name": "Statistiques",
+      "track": "F02",
+      "track_name": "Filière Data (fictive)",
+      "teacher": "P07"
+    },
+    {
+      "code": "M08",
+      "name": "Machine Learning",
+      "track": "F02",
+      "track_name": "Filière Data (fictive)",
+      "teacher": "P08"
+    },
+    {
+      "code": "M09",
+      "name": "Data Engineering",
+      "track": "F02",
+      "track_name": "Filière Data (fictive)",
+      "teacher": "P01"
+    },
+    {
+      "code": "M10",
+      "name": "Visualisation",
+      "track": "F02",
+      "track_name": "Filière Data (fictive)",
+      "teacher": "P02"
+    }
+  ],
+  "04_horaires": [
+    {
+      "code": "H01",
+      "name": "Cours ERP",
+      "module": "M01",
+      "teacher": "P01",
+      "start": "2027-01-04 09:00:00",
+      "stop": "2027-01-04 11:00:00",
+      "room": "S01"
+    },
+    {
+      "code": "H02",
+      "name": "Cours Gouvernance SI",
+      "module": "M02",
+      "teacher": "P02",
+      "start": "2027-01-04 12:00:00",
+      "stop": "2027-01-04 14:00:00",
+      "room": "S01"
+    },
+    {
+      "code": "H03",
+      "name": "Cours Bases de données",
+      "module": "M03",
+      "teacher": "P03",
+      "start": "2027-01-05 09:00:00",
+      "stop": "2027-01-05 11:00:00",
+      "room": "S01"
+    },
+    {
+      "code": "H04",
+      "name": "Cours Réseaux",
+      "module": "M04",
+      "teacher": "P04",
+      "start": "2027-01-05 12:00:00",
+      "stop": "2027-01-05 14:00:00",
+      "room": "S01"
+    },
+    {
+      "code": "H05",
+      "name": "Cours Gestion de projet",
+      "module": "M05",
+      "teacher": "P05",
+      "start": "2027-01-06 09:00:00",
+      "stop": "2027-01-06 11:00:00",
+      "room": "S01"
+    },
+    {
+      "code": "H06",
+      "name": "Cours Python",
+      "module": "M06",
+      "teacher": "P06",
+      "start": "2027-01-06 12:00:00",
+      "stop": "2027-01-06 14:00:00",
+      "room": "S02"
+    },
+    {
+      "code": "H07",
+      "name": "Cours Statistiques",
+      "module": "M07",
+      "teacher": "P07",
+      "start": "2027-01-07 09:00:00",
+      "stop": "2027-01-07 11:00:00",
+      "room": "S02"
+    },
+    {
+      "code": "H08",
+      "name": "Cours Machine Learning",
+      "module": "M08",
+      "teacher": "P08",
+      "start": "2027-01-07 12:00:00",
+      "stop": "2027-01-07 14:00:00",
+      "room": "S02"
+    },
+    {
+      "code": "H09",
+      "name": "Cours Data Engineering",
+      "module": "M09",
+      "teacher": "P01",
+      "start": "2027-01-08 09:00:00",
+      "stop": "2027-01-08 11:00:00",
+      "room": "S02"
+    },
+    {
+      "code": "H10",
+      "name": "Cours Visualisation",
+      "module": "M10",
+      "teacher": "P02",
+      "start": "2027-01-08 12:00:00",
+      "stop": "2027-01-08 14:00:00",
+      "room": "S02"
+    }
+  ],
+  "05_controles": [
+    {
+      "code": "C01",
+      "name": "Contrôle ERP",
+      "module": "M01",
+      "teacher": "P01",
+      "start": "2027-01-18 09:00:00",
+      "stop": "2027-01-18 11:00:00",
+      "room": "S01"
+    },
+    {
+      "code": "C02",
+      "name": "Contrôle Gouvernance SI",
+      "module": "M02",
+      "teacher": "P02",
+      "start": "2027-01-18 12:00:00",
+      "stop": "2027-01-18 14:00:00",
+      "room": "S01"
+    },
+    {
+      "code": "C03",
+      "name": "Contrôle Bases de données",
+      "module": "M03",
+      "teacher": "P03",
+      "start": "2027-01-19 09:00:00",
+      "stop": "2027-01-19 11:00:00",
+      "room": "S01"
+    },
+    {
+      "code": "C04",
+      "name": "Contrôle Réseaux",
+      "module": "M04",
+      "teacher": "P04",
+      "start": "2027-01-19 12:00:00",
+      "stop": "2027-01-19 14:00:00",
+      "room": "S01"
+    },
+    {
+      "code": "C05",
+      "name": "Contrôle Gestion de projet",
+      "module": "M05",
+      "teacher": "P05",
+      "start": "2027-01-20 09:00:00",
+      "stop": "2027-01-20 11:00:00",
+      "room": "S01"
+    },
+    {
+      "code": "C06",
+      "name": "Contrôle Python",
+      "module": "M06",
+      "teacher": "P06",
+      "start": "2027-01-20 12:00:00",
+      "stop": "2027-01-20 14:00:00",
+      "room": "S02"
+    },
+    {
+      "code": "C07",
+      "name": "Contrôle Statistiques",
+      "module": "M07",
+      "teacher": "P07",
+      "start": "2027-01-21 09:00:00",
+      "stop": "2027-01-21 11:00:00",
+      "room": "S02"
+    },
+    {
+      "code": "C08",
+      "name": "Contrôle Machine Learning",
+      "module": "M08",
+      "teacher": "P08",
+      "start": "2027-01-21 12:00:00",
+      "stop": "2027-01-21 14:00:00",
+      "room": "S02"
+    },
+    {
+      "code": "C09",
+      "name": "Contrôle Data Engineering",
+      "module": "M09",
+      "teacher": "P01",
+      "start": "2027-01-22 09:00:00",
+      "stop": "2027-01-22 11:00:00",
+      "room": "S02"
+    },
+    {
+      "code": "C10",
+      "name": "Contrôle Visualisation",
+      "module": "M10",
+      "teacher": "P02",
+      "start": "2027-01-22 12:00:00",
+      "stop": "2027-01-22 14:00:00",
+      "room": "S02"
+    }
+  ],
+  "06_examens": [
+    {
+      "code": "X01",
+      "name": "Examen ERP",
+      "module": "M01",
+      "teacher": "P01",
+      "start": "2027-02-01 09:00:00",
+      "stop": "2027-02-01 11:00:00",
+      "room": "S01"
+    },
+    {
+      "code": "X02",
+      "name": "Examen Gouvernance SI",
+      "module": "M02",
+      "teacher": "P02",
+      "start": "2027-02-01 12:00:00",
+      "stop": "2027-02-01 14:00:00",
+      "room": "S01"
+    },
+    {
+      "code": "X03",
+      "name": "Examen Bases de données",
+      "module": "M03",
+      "teacher": "P03",
+      "start": "2027-02-02 09:00:00",
+      "stop": "2027-02-02 11:00:00",
+      "room": "S01"
+    },
+    {
+      "code": "X04",
+      "name": "Examen Réseaux",
+      "module": "M04",
+      "teacher": "P04",
+      "start": "2027-02-02 12:00:00",
+      "stop": "2027-02-02 14:00:00",
+      "room": "S01"
+    },
+    {
+      "code": "X05",
+      "name": "Examen Gestion de projet",
+      "module": "M05",
+      "teacher": "P05",
+      "start": "2027-02-03 09:00:00",
+      "stop": "2027-02-03 11:00:00",
+      "room": "S01"
+    },
+    {
+      "code": "X06",
+      "name": "Examen Python",
+      "module": "M06",
+      "teacher": "P06",
+      "start": "2027-02-03 12:00:00",
+      "stop": "2027-02-03 14:00:00",
+      "room": "S02"
+    },
+    {
+      "code": "X07",
+      "name": "Examen Statistiques",
+      "module": "M07",
+      "teacher": "P07",
+      "start": "2027-02-04 09:00:00",
+      "stop": "2027-02-04 11:00:00",
+      "room": "S02"
+    },
+    {
+      "code": "X08",
+      "name": "Examen Machine Learning",
+      "module": "M08",
+      "teacher": "P08",
+      "start": "2027-02-04 12:00:00",
+      "stop": "2027-02-04 14:00:00",
+      "room": "S02"
+    },
+    {
+      "code": "X09",
+      "name": "Examen Data Engineering",
+      "module": "M09",
+      "teacher": "P01",
+      "start": "2027-02-05 09:00:00",
+      "stop": "2027-02-05 11:00:00",
+      "room": "S02"
+    },
+    {
+      "code": "X10",
+      "name": "Examen Visualisation",
+      "module": "M10",
+      "teacher": "P02",
+      "start": "2027-02-05 12:00:00",
+      "stop": "2027-02-05 14:00:00",
+      "room": "S02"
+    }
+  ],
+  "07_notes": [
+    {
+      "student": "E001",
+      "module": "M01",
+      "control": 8.0,
+      "exam": 9.0,
+      "final": 8.6
+    },
+    {
+      "student": "E002",
+      "module": "M01",
+      "control": 8.9,
+      "exam": 9.9,
+      "final": 9.5
+    },
+    {
+      "student": "E003",
+      "module": "M01",
+      "control": 9.8,
+      "exam": 10.8,
+      "final": 10.4
+    },
+    {
+      "student": "E004",
+      "module": "M01",
+      "control": 10.7,
+      "exam": 11.7,
+      "final": 11.3
+    },
+    {
+      "student": "E005",
+      "module": "M01",
+      "control": 11.6,
+      "exam": 12.6,
+      "final": 12.2
+    },
+    {
+      "student": "E006",
+      "module": "M01",
+      "control": 12.5,
+      "exam": 13.5,
+      "final": 13.1
+    },
+    {
+      "student": "E007",
+      "module": "M01",
+      "control": 13.4,
+      "exam": 14.4,
+      "final": 14.0
+    },
+    {
+      "student": "E008",
+      "module": "M01",
+      "control": 14.3,
+      "exam": 15.3,
+      "final": 14.9
+    },
+    {
+      "student": "E009",
+      "module": "M01",
+      "control": 15.2,
+      "exam": 16.2,
+      "final": 15.8
+    },
+    {
+      "student": "E010",
+      "module": "M01",
+      "control": 16.1,
+      "exam": 17.1,
+      "final": 16.7
+    },
+    {
+      "student": "E011",
+      "module": "M01",
+      "control": 17.0,
+      "exam": 18.0,
+      "final": 17.6
+    },
+    {
+      "student": "E012",
+      "module": "M01",
+      "control": 17.9,
+      "exam": 18.9,
+      "final": 18.5
+    },
+    {
+      "student": "E013",
+      "module": "M01",
+      "control": 18.8,
+      "exam": 9.0,
+      "final": 12.92
+    },
+    {
+      "student": "E014",
+      "module": "M01",
+      "control": 8.0,
+      "exam": 9.9,
+      "final": 9.14
+    },
+    {
+      "student": "E015",
+      "module": "M01",
+      "control": 8.9,
+      "exam": 10.8,
+      "final": 10.04
+    },
+    {
+      "student": "E001",
+      "module": "M02",
+      "control": 8.9,
+      "exam": 10.8,
+      "final": 10.04
+    },
+    {
+      "student": "E002",
+      "module": "M02",
+      "control": 9.8,
+      "exam": 11.7,
+      "final": 10.94
+    },
+    {
+      "student": "E003",
+      "module": "M02",
+      "control": 10.7,
+      "exam": 12.6,
+      "final": 11.84
+    },
+    {
+      "student": "E004",
+      "module": "M02",
+      "control": 11.6,
+      "exam": 13.5,
+      "final": 12.74
+    },
+    {
+      "student": "E005",
+      "module": "M02",
+      "control": 12.5,
+      "exam": 14.4,
+      "final": 13.64
+    },
+    {
+      "student": "E006",
+      "module": "M02",
+      "control": 13.4,
+      "exam": 15.3,
+      "final": 14.54
+    },
+    {
+      "student": "E007",
+      "module": "M02",
+      "control": 14.3,
+      "exam": 16.2,
+      "final": 15.44
+    },
+    {
+      "student": "E008",
+      "module": "M02",
+      "control": 15.2,
+      "exam": 17.1,
+      "final": 16.34
+    },
+    {
+      "student": "E009",
+      "module": "M02",
+      "control": 16.1,
+      "exam": 18.0,
+      "final": 17.24
+    },
+    {
+      "student": "E010",
+      "module": "M02",
+      "control": 17.0,
+      "exam": 18.9,
+      "final": 18.14
+    },
+    {
+      "student": "E011",
+      "module": "M02",
+      "control": 17.9,
+      "exam": 9.0,
+      "final": 12.56
+    },
+    {
+      "student": "E012",
+      "module": "M02",
+      "control": 18.8,
+      "exam": 9.9,
+      "final": 13.46
+    },
+    {
+      "student": "E013",
+      "module": "M02",
+      "control": 8.0,
+      "exam": 10.8,
+      "final": 9.68
+    },
+    {
+      "student": "E014",
+      "module": "M02",
+      "control": 8.9,
+      "exam": 11.7,
+      "final": 10.58
+    },
+    {
+      "student": "E015",
+      "module": "M02",
+      "control": 9.8,
+      "exam": 12.6,
+      "final": 11.48
+    },
+    {
+      "student": "E001",
+      "module": "M03",
+      "control": 9.8,
+      "exam": 12.6,
+      "final": 11.48
+    },
+    {
+      "student": "E002",
+      "module": "M03",
+      "control": 10.7,
+      "exam": 13.5,
+      "final": 12.38
+    },
+    {
+      "student": "E003",
+      "module": "M03",
+      "control": 11.6,
+      "exam": 14.4,
+      "final": 13.28
+    },
+    {
+      "student": "E004",
+      "module": "M03",
+      "control": 12.5,
+      "exam": 15.3,
+      "final": 14.18
+    },
+    {
+      "student": "E005",
+      "module": "M03",
+      "control": 13.4,
+      "exam": 16.2,
+      "final": 15.08
+    },
+    {
+      "student": "E006",
+      "module": "M03",
+      "control": 14.3,
+      "exam": 17.1,
+      "final": 15.98
+    },
+    {
+      "student": "E007",
+      "module": "M03",
+      "control": 15.2,
+      "exam": 18.0,
+      "final": 16.88
+    },
+    {
+      "student": "E008",
+      "module": "M03",
+      "control": 16.1,
+      "exam": 18.9,
+      "final": 17.78
+    },
+    {
+      "student": "E009",
+      "module": "M03",
+      "control": 17.0,
+      "exam": 9.0,
+      "final": 12.2
+    },
+    {
+      "student": "E010",
+      "module": "M03",
+      "control": 17.9,
+      "exam": 9.9,
+      "final": 13.1
+    },
+    {
+      "student": "E011",
+      "module": "M03",
+      "control": 18.8,
+      "exam": 10.8,
+      "final": 14.0
+    },
+    {
+      "student": "E012",
+      "module": "M03",
+      "control": 8.0,
+      "exam": 11.7,
+      "final": 10.22
+    },
+    {
+      "student": "E013",
+      "module": "M03",
+      "control": 8.9,
+      "exam": 12.6,
+      "final": 11.12
+    },
+    {
+      "student": "E014",
+      "module": "M03",
+      "control": 9.8,
+      "exam": 13.5,
+      "final": 12.02
+    },
+    {
+      "student": "E015",
+      "module": "M03",
+      "control": 10.7,
+      "exam": 14.4,
+      "final": 12.92
+    },
+    {
+      "student": "E001",
+      "module": "M04",
+      "control": 10.7,
+      "exam": 14.4,
+      "final": 12.92
+    },
+    {
+      "student": "E002",
+      "module": "M04",
+      "control": 11.6,
+      "exam": 15.3,
+      "final": 13.82
+    },
+    {
+      "student": "E003",
+      "module": "M04",
+      "control": 12.5,
+      "exam": 16.2,
+      "final": 14.72
+    },
+    {
+      "student": "E004",
+      "module": "M04",
+      "control": 13.4,
+      "exam": 17.1,
+      "final": 15.62
+    },
+    {
+      "student": "E005",
+      "module": "M04",
+      "control": 14.3,
+      "exam": 18.0,
+      "final": 16.52
+    },
+    {
+      "student": "E006",
+      "module": "M04",
+      "control": 15.2,
+      "exam": 18.9,
+      "final": 17.42
+    },
+    {
+      "student": "E007",
+      "module": "M04",
+      "control": 16.1,
+      "exam": 9.0,
+      "final": 11.84
+    },
+    {
+      "student": "E008",
+      "module": "M04",
+      "control": 17.0,
+      "exam": 9.9,
+      "final": 12.74
+    },
+    {
+      "student": "E009",
+      "module": "M04",
+      "control": 17.9,
+      "exam": 10.8,
+      "final": 13.64
+    },
+    {
+      "student": "E010",
+      "module": "M04",
+      "control": 18.8,
+      "exam": 11.7,
+      "final": 14.54
+    },
+    {
+      "student": "E011",
+      "module": "M04",
+      "control": 8.0,
+      "exam": 12.6,
+      "final": 10.76
+    },
+    {
+      "student": "E012",
+      "module": "M04",
+      "control": 8.9,
+      "exam": 13.5,
+      "final": 11.66
+    },
+    {
+      "student": "E013",
+      "module": "M04",
+      "control": 9.8,
+      "exam": 14.4,
+      "final": 12.56
+    },
+    {
+      "student": "E014",
+      "module": "M04",
+      "control": 10.7,
+      "exam": 15.3,
+      "final": 13.46
+    },
+    {
+      "student": "E015",
+      "module": "M04",
+      "control": 11.6,
+      "exam": 16.2,
+      "final": 14.36
+    },
+    {
+      "student": "E001",
+      "module": "M05",
+      "control": 11.6,
+      "exam": 16.2,
+      "final": 14.36
+    },
+    {
+      "student": "E002",
+      "module": "M05",
+      "control": 12.5,
+      "exam": 17.1,
+      "final": 15.26
+    },
+    {
+      "student": "E003",
+      "module": "M05",
+      "control": 13.4,
+      "exam": 18.0,
+      "final": 16.16
+    },
+    {
+      "student": "E004",
+      "module": "M05",
+      "control": 14.3,
+      "exam": 18.9,
+      "final": 17.06
+    },
+    {
+      "student": "E005",
+      "module": "M05",
+      "control": 15.2,
+      "exam": 9.0,
+      "final": 11.48
+    },
+    {
+      "student": "E006",
+      "module": "M05",
+      "control": 16.1,
+      "exam": 9.9,
+      "final": 12.38
+    },
+    {
+      "student": "E007",
+      "module": "M05",
+      "control": 17.0,
+      "exam": 10.8,
+      "final": 13.28
+    },
+    {
+      "student": "E008",
+      "module": "M05",
+      "control": 17.9,
+      "exam": 11.7,
+      "final": 14.18
+    },
+    {
+      "student": "E009",
+      "module": "M05",
+      "control": 18.8,
+      "exam": 12.6,
+      "final": 15.08
+    },
+    {
+      "student": "E010",
+      "module": "M05",
+      "control": 8.0,
+      "exam": 13.5,
+      "final": 11.3
+    },
+    {
+      "student": "E011",
+      "module": "M05",
+      "control": 8.9,
+      "exam": 14.4,
+      "final": 12.2
+    },
+    {
+      "student": "E012",
+      "module": "M05",
+      "control": 9.8,
+      "exam": 15.3,
+      "final": 13.1
+    },
+    {
+      "student": "E013",
+      "module": "M05",
+      "control": 10.7,
+      "exam": 16.2,
+      "final": 14.0
+    },
+    {
+      "student": "E014",
+      "module": "M05",
+      "control": 11.6,
+      "exam": 17.1,
+      "final": 14.9
+    },
+    {
+      "student": "E015",
+      "module": "M05",
+      "control": 12.5,
+      "exam": 18.0,
+      "final": 15.8
+    },
+    {
+      "student": "E016",
+      "module": "M06",
+      "control": 14.3,
+      "exam": 9.9,
+      "final": 11.66
+    },
+    {
+      "student": "E017",
+      "module": "M06",
+      "control": 15.2,
+      "exam": 10.8,
+      "final": 12.56
+    },
+    {
+      "student": "E018",
+      "module": "M06",
+      "control": 16.1,
+      "exam": 11.7,
+      "final": 13.46
+    },
+    {
+      "student": "E019",
+      "module": "M06",
+      "control": 17.0,
+      "exam": 12.6,
+      "final": 14.36
+    },
+    {
+      "student": "E020",
+      "module": "M06",
+      "control": 17.9,
+      "exam": 13.5,
+      "final": 15.26
+    },
+    {
+      "student": "E021",
+      "module": "M06",
+      "control": 18.8,
+      "exam": 14.4,
+      "final": 16.16
+    },
+    {
+      "student": "E022",
+      "module": "M06",
+      "control": 8.0,
+      "exam": 15.3,
+      "final": 12.38
+    },
+    {
+      "student": "E023",
+      "module": "M06",
+      "control": 8.9,
+      "exam": 16.2,
+      "final": 13.28
+    },
+    {
+      "student": "E024",
+      "module": "M06",
+      "control": 9.8,
+      "exam": 17.1,
+      "final": 14.18
+    },
+    {
+      "student": "E025",
+      "module": "M06",
+      "control": 10.7,
+      "exam": 18.0,
+      "final": 15.08
+    },
+    {
+      "student": "E026",
+      "module": "M06",
+      "control": 11.6,
+      "exam": 18.9,
+      "final": 15.98
+    },
+    {
+      "student": "E027",
+      "module": "M06",
+      "control": 12.5,
+      "exam": 9.0,
+      "final": 10.4
+    },
+    {
+      "student": "E028",
+      "module": "M06",
+      "control": 13.4,
+      "exam": 9.9,
+      "final": 11.3
+    },
+    {
+      "student": "E029",
+      "module": "M06",
+      "control": 14.3,
+      "exam": 10.8,
+      "final": 12.2
+    },
+    {
+      "student": "E030",
+      "module": "M06",
+      "control": 15.2,
+      "exam": 11.7,
+      "final": 13.1
+    },
+    {
+      "student": "E016",
+      "module": "M07",
+      "control": 15.2,
+      "exam": 11.7,
+      "final": 13.1
+    },
+    {
+      "student": "E017",
+      "module": "M07",
+      "control": 16.1,
+      "exam": 12.6,
+      "final": 14.0
+    },
+    {
+      "student": "E018",
+      "module": "M07",
+      "control": 17.0,
+      "exam": 13.5,
+      "final": 14.9
+    },
+    {
+      "student": "E019",
+      "module": "M07",
+      "control": 17.9,
+      "exam": 14.4,
+      "final": 15.8
+    },
+    {
+      "student": "E020",
+      "module": "M07",
+      "control": 18.8,
+      "exam": 15.3,
+      "final": 16.7
+    },
+    {
+      "student": "E021",
+      "module": "M07",
+      "control": 8.0,
+      "exam": 16.2,
+      "final": 12.92
+    },
+    {
+      "student": "E022",
+      "module": "M07",
+      "control": 8.9,
+      "exam": 17.1,
+      "final": 13.82
+    },
+    {
+      "student": "E023",
+      "module": "M07",
+      "control": 9.8,
+      "exam": 18.0,
+      "final": 14.72
+    },
+    {
+      "student": "E024",
+      "module": "M07",
+      "control": 10.7,
+      "exam": 18.9,
+      "final": 15.62
+    },
+    {
+      "student": "E025",
+      "module": "M07",
+      "control": 11.6,
+      "exam": 9.0,
+      "final": 10.04
+    },
+    {
+      "student": "E026",
+      "module": "M07",
+      "control": 12.5,
+      "exam": 9.9,
+      "final": 10.94
+    },
+    {
+      "student": "E027",
+      "module": "M07",
+      "control": 13.4,
+      "exam": 10.8,
+      "final": 11.84
+    },
+    {
+      "student": "E028",
+      "module": "M07",
+      "control": 14.3,
+      "exam": 11.7,
+      "final": 12.74
+    },
+    {
+      "student": "E029",
+      "module": "M07",
+      "control": 15.2,
+      "exam": 12.6,
+      "final": 13.64
+    },
+    {
+      "student": "E030",
+      "module": "M07",
+      "control": 16.1,
+      "exam": 13.5,
+      "final": 14.54
+    },
+    {
+      "student": "E016",
+      "module": "M08",
+      "control": 16.1,
+      "exam": 13.5,
+      "final": 14.54
+    },
+    {
+      "student": "E017",
+      "module": "M08",
+      "control": 17.0,
+      "exam": 14.4,
+      "final": 15.44
+    },
+    {
+      "student": "E018",
+      "module": "M08",
+      "control": 17.9,
+      "exam": 15.3,
+      "final": 16.34
+    },
+    {
+      "student": "E019",
+      "module": "M08",
+      "control": 18.8,
+      "exam": 16.2,
+      "final": 17.24
+    },
+    {
+      "student": "E020",
+      "module": "M08",
+      "control": 8.0,
+      "exam": 17.1,
+      "final": 13.46
+    },
+    {
+      "student": "E021",
+      "module": "M08",
+      "control": 8.9,
+      "exam": 18.0,
+      "final": 14.36
+    },
+    {
+      "student": "E022",
+      "module": "M08",
+      "control": 9.8,
+      "exam": 18.9,
+      "final": 15.26
+    },
+    {
+      "student": "E023",
+      "module": "M08",
+      "control": 10.7,
+      "exam": 9.0,
+      "final": 9.68
+    },
+    {
+      "student": "E024",
+      "module": "M08",
+      "control": 11.6,
+      "exam": 9.9,
+      "final": 10.58
+    },
+    {
+      "student": "E025",
+      "module": "M08",
+      "control": 12.5,
+      "exam": 10.8,
+      "final": 11.48
+    },
+    {
+      "student": "E026",
+      "module": "M08",
+      "control": 13.4,
+      "exam": 11.7,
+      "final": 12.38
+    },
+    {
+      "student": "E027",
+      "module": "M08",
+      "control": 14.3,
+      "exam": 12.6,
+      "final": 13.28
+    },
+    {
+      "student": "E028",
+      "module": "M08",
+      "control": 15.2,
+      "exam": 13.5,
+      "final": 14.18
+    },
+    {
+      "student": "E029",
+      "module": "M08",
+      "control": 16.1,
+      "exam": 14.4,
+      "final": 15.08
+    },
+    {
+      "student": "E030",
+      "module": "M08",
+      "control": 17.0,
+      "exam": 15.3,
+      "final": 15.98
+    },
+    {
+      "student": "E016",
+      "module": "M09",
+      "control": 17.0,
+      "exam": 15.3,
+      "final": 15.98
+    },
+    {
+      "student": "E017",
+      "module": "M09",
+      "control": 17.9,
+      "exam": 16.2,
+      "final": 16.88
+    },
+    {
+      "student": "E018",
+      "module": "M09",
+      "control": 18.8,
+      "exam": 17.1,
+      "final": 17.78
+    },
+    {
+      "student": "E019",
+      "module": "M09",
+      "control": 8.0,
+      "exam": 18.0,
+      "final": 14.0
+    },
+    {
+      "student": "E020",
+      "module": "M09",
+      "control": 8.9,
+      "exam": 18.9,
+      "final": 14.9
+    },
+    {
+      "student": "E021",
+      "module": "M09",
+      "control": 9.8,
+      "exam": 9.0,
+      "final": 9.32
+    },
+    {
+      "student": "E022",
+      "module": "M09",
+      "control": 10.7,
+      "exam": 9.9,
+      "final": 10.22
+    },
+    {
+      "student": "E023",
+      "module": "M09",
+      "control": 11.6,
+      "exam": 10.8,
+      "final": 11.12
+    },
+    {
+      "student": "E024",
+      "module": "M09",
+      "control": 12.5,
+      "exam": 11.7,
+      "final": 12.02
+    },
+    {
+      "student": "E025",
+      "module": "M09",
+      "control": 13.4,
+      "exam": 12.6,
+      "final": 12.92
+    },
+    {
+      "student": "E026",
+      "module": "M09",
+      "control": 14.3,
+      "exam": 13.5,
+      "final": 13.82
+    },
+    {
+      "student": "E027",
+      "module": "M09",
+      "control": 15.2,
+      "exam": 14.4,
+      "final": 14.72
+    },
+    {
+      "student": "E028",
+      "module": "M09",
+      "control": 16.1,
+      "exam": 15.3,
+      "final": 15.62
+    },
+    {
+      "student": "E029",
+      "module": "M09",
+      "control": 17.0,
+      "exam": 16.2,
+      "final": 16.52
+    },
+    {
+      "student": "E030",
+      "module": "M09",
+      "control": 17.9,
+      "exam": 17.1,
+      "final": 17.42
+    },
+    {
+      "student": "E016",
+      "module": "M10",
+      "control": 17.9,
+      "exam": 17.1,
+      "final": 17.42
+    },
+    {
+      "student": "E017",
+      "module": "M10",
+      "control": 18.8,
+      "exam": 18.0,
+      "final": 18.32
+    },
+    {
+      "student": "E018",
+      "module": "M10",
+      "control": 8.0,
+      "exam": 18.9,
+      "final": 14.54
+    },
+    {
+      "student": "E019",
+      "module": "M10",
+      "control": 8.9,
+      "exam": 9.0,
+      "final": 8.96
+    },
+    {
+      "student": "E020",
+      "module": "M10",
+      "control": 9.8,
+      "exam": 9.9,
+      "final": 9.86
+    },
+    {
+      "student": "E021",
+      "module": "M10",
+      "control": 10.7,
+      "exam": 10.8,
+      "final": 10.76
+    },
+    {
+      "student": "E022",
+      "module": "M10",
+      "control": 11.6,
+      "exam": 11.7,
+      "final": 11.66
+    },
+    {
+      "student": "E023",
+      "module": "M10",
+      "control": 12.5,
+      "exam": 12.6,
+      "final": 12.56
+    },
+    {
+      "student": "E024",
+      "module": "M10",
+      "control": 13.4,
+      "exam": 13.5,
+      "final": 13.46
+    },
+    {
+      "student": "E025",
+      "module": "M10",
+      "control": 14.3,
+      "exam": 14.4,
+      "final": 14.36
+    },
+    {
+      "student": "E026",
+      "module": "M10",
+      "control": 15.2,
+      "exam": 15.3,
+      "final": 15.26
+    },
+    {
+      "student": "E027",
+      "module": "M10",
+      "control": 16.1,
+      "exam": 16.2,
+      "final": 16.16
+    },
+    {
+      "student": "E028",
+      "module": "M10",
+      "control": 17.0,
+      "exam": 17.1,
+      "final": 17.06
+    },
+    {
+      "student": "E029",
+      "module": "M10",
+      "control": 17.9,
+      "exam": 18.0,
+      "final": 17.96
+    },
+    {
+      "student": "E030",
+      "module": "M10",
+      "control": 18.8,
+      "exam": 18.9,
+      "final": 18.86
+    }
+  ]
+}

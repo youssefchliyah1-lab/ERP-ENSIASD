@@ -1,0 +1,11 @@
+Introduction aux ERP
+
+Un ERP est un progiciel de gestion intégré permettant de centraliser les données et de coordonner les processus d'une organisation.
+
+Les principales fonctions d'un ERP concernent les ressources humaines, la comptabilité, la gestion commerciale, les achats et la logistique. Une base de données commune facilite le partage des informations entre les différents services.
+
+La mise en place d'un ERP nécessite plusieurs étapes : analyse des besoins, conception, paramétrage, migration des données, tests, déploiement et formation des utilisateurs.
+
+Les principaux avantages sont l'automatisation des processus, la réduction des doublons, l'amélioration de la traçabilité et l'aide à la décision.
+
+Toutefois, un projet ERP présente des risques, notamment les problèmes de qualité des données, la résistance au changement et les difficultés de personnalisation.

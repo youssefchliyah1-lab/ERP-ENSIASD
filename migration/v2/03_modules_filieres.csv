@@ -1,0 +1,121 @@
+﻿code,name,track,track_name,teacher,semester,element,element_name,element_weight,assessment,assessment_name,kind,assessment_weight
+M01,ERP,F01,MGSI,P01,1,M01-E1,ERP / élément 1,50.0,M01-E1-CC,Contrôle continu,control,40.0
+M01,ERP,F01,MGSI,P01,1,M01-E1,ERP / élément 1,50.0,M01-E1-EX,Examen,exam,60.0
+M01,ERP,F01,MGSI,P01,1,M01-E2,ERP / élément 2,50.0,M01-E2-CC,Contrôle continu,control,40.0
+M01,ERP,F01,MGSI,P01,1,M01-E2,ERP / élément 2,50.0,M01-E2-EX,Examen,exam,60.0
+M02,Gouvernance SI,F01,MGSI,P02,1,M02-E1,Gouvernance SI / élément 1,60.0,M02-E1-CC,Contrôle continu,control,40.0
+M02,Gouvernance SI,F01,MGSI,P02,1,M02-E1,Gouvernance SI / élément 1,60.0,M02-E1-EX,Examen,exam,60.0
+M02,Gouvernance SI,F01,MGSI,P02,1,M02-E2,Gouvernance SI / élément 2,40.0,M02-E2-CC,Contrôle continu,control,40.0
+M02,Gouvernance SI,F01,MGSI,P02,1,M02-E2,Gouvernance SI / élément 2,40.0,M02-E2-EX,Examen,exam,60.0
+M03,Bases de données,F01,MGSI,P03,1,M03-E1,Bases de données / élément 1,60.0,M03-E1-CC,Contrôle continu,control,40.0
+M03,Bases de données,F01,MGSI,P03,1,M03-E1,Bases de données / élément 1,60.0,M03-E1-EX,Examen,exam,60.0
+M03,Bases de données,F01,MGSI,P03,1,M03-E2,Bases de données / élément 2,40.0,M03-E2-CC,Contrôle continu,control,40.0
+M03,Bases de données,F01,MGSI,P03,1,M03-E2,Bases de données / élément 2,40.0,M03-E2-EX,Examen,exam,60.0
+M04,Réseaux,F01,MGSI,P04,1,M04-E1,Réseaux / élément 1,60.0,M04-E1-CC,Contrôle continu,control,40.0
+M04,Réseaux,F01,MGSI,P04,1,M04-E1,Réseaux / élément 1,60.0,M04-E1-EX,Examen,exam,60.0
+M04,Réseaux,F01,MGSI,P04,1,M04-E2,Réseaux / élément 2,40.0,M04-E2-CC,Contrôle continu,control,40.0
+M04,Réseaux,F01,MGSI,P04,1,M04-E2,Réseaux / élément 2,40.0,M04-E2-EX,Examen,exam,60.0
+M05,Gestion de projet,F01,MGSI,P05,1,M05-E1,Gestion de projet / élément 1,60.0,M05-E1-CC,Contrôle continu,control,40.0
+M05,Gestion de projet,F01,MGSI,P05,1,M05-E1,Gestion de projet / élément 1,60.0,M05-E1-EX,Examen,exam,60.0
+M05,Gestion de projet,F01,MGSI,P05,1,M05-E2,Gestion de projet / élément 2,40.0,M05-E2-CC,Contrôle continu,control,40.0
+M05,Gestion de projet,F01,MGSI,P05,1,M05-E2,Gestion de projet / élément 2,40.0,M05-E2-EX,Examen,exam,60.0
+M06,Python,F02,Filière Data (fictive),P06,1,M06-E1,Python / élément 1,60.0,M06-E1-CC,Contrôle continu,control,40.0
+M06,Python,F02,Filière Data (fictive),P06,1,M06-E1,Python / élément 1,60.0,M06-E1-EX,Examen,exam,60.0
+M06,Python,F02,Filière Data (fictive),P06,1,M06-E2,Python / élément 2,40.0,M06-E2-CC,Contrôle continu,control,40.0
+M06,Python,F02,Filière Data (fictive),P06,1,M06-E2,Python / élément 2,40.0,M06-E2-EX,Examen,exam,60.0
+M07,Statistiques,F02,Filière Data (fictive),P07,1,M07-E1,Statistiques / élément 1,60.0,M07-E1-CC,Contrôle continu,control,40.0
+M07,Statistiques,F02,Filière Data (fictive),P07,1,M07-E1,Statistiques / élément 1,60.0,M07-E1-EX,Examen,exam,60.0
+M07,Statistiques,F02,Filière Data (fictive),P07,1,M07-E2,Statistiques / élément 2,40.0,M07-E2-CC,Contrôle continu,control,40.0
+M07,Statistiques,F02,Filière Data (fictive),P07,1,M07-E2,Statistiques / élément 2,40.0,M07-E2-EX,Examen,exam,60.0
+M08,Machine Learning,F02,Filière Data (fictive),P08,1,M08-E1,Machine Learning / élément 1,60.0,M08-E1-CC,Contrôle continu,control,40.0
+M08,Machine Learning,F02,Filière Data (fictive),P08,1,M08-E1,Machine Learning / élément 1,60.0,M08-E1-EX,Examen,exam,60.0
+M08,Machine Learning,F02,Filière Data (fictive),P08,1,M08-E2,Machine Learning / élément 2,40.0,M08-E2-CC,Contrôle continu,control,40.0
+M08,Machine Learning,F02,Filière Data (fictive),P08,1,M08-E2,Machine Learning / élément 2,40.0,M08-E2-EX,Examen,exam,60.0
+M09,Data Engineering,F02,Filière Data (fictive),P01,1,M09-E1,Data Engineering / élément 1,60.0,M09-E1-CC,Contrôle continu,control,40.0
+M09,Data Engineering,F02,Filière Data (fictive),P01,1,M09-E1,Data Engineering / élément 1,60.0,M09-E1-EX,Examen,exam,60.0
+M09,Data Engineering,F02,Filière Data (fictive),P01,1,M09-E2,Data Engineering / élément 2,40.0,M09-E2-CC,Contrôle continu,control,40.0
+M09,Data Engineering,F02,Filière Data (fictive),P01,1,M09-E2,Data Engineering / élément 2,40.0,M09-E2-EX,Examen,exam,60.0
+M10,Visualisation,F02,Filière Data (fictive),P02,1,M10-E1,Visualisation / élément 1,60.0,M10-E1-CC,Contrôle continu,control,40.0
+M10,Visualisation,F02,Filière Data (fictive),P02,1,M10-E1,Visualisation / élément 1,60.0,M10-E1-EX,Examen,exam,60.0
+M10,Visualisation,F02,Filière Data (fictive),P02,1,M10-E2,Visualisation / élément 2,40.0,M10-E2-CC,Contrôle continu,control,40.0
+M10,Visualisation,F02,Filière Data (fictive),P02,1,M10-E2,Visualisation / élément 2,40.0,M10-E2-EX,Examen,exam,60.0
+M11,Audit SI,F01,MGSI,P03,2,M11-E1,Audit SI / élément 1,60.0,M11-E1-CC,Contrôle continu,control,40.0
+M11,Audit SI,F01,MGSI,P03,2,M11-E1,Audit SI / élément 1,60.0,M11-E1-EX,Examen,exam,60.0
+M11,Audit SI,F01,MGSI,P03,2,M11-E2,Audit SI / élément 2,40.0,M11-E2-CC,Contrôle continu,control,40.0
+M11,Audit SI,F01,MGSI,P03,2,M11-E2,Audit SI / élément 2,40.0,M11-E2-EX,Examen,exam,60.0
+M12,ERP avancé,F01,MGSI,P04,2,M12-E1,ERP avancé / élément 1,60.0,M12-E1-CC,Contrôle continu,control,40.0
+M12,ERP avancé,F01,MGSI,P04,2,M12-E1,ERP avancé / élément 1,60.0,M12-E1-EX,Examen,exam,60.0
+M12,ERP avancé,F01,MGSI,P04,2,M12-E2,ERP avancé / élément 2,40.0,M12-E2-CC,Contrôle continu,control,40.0
+M12,ERP avancé,F01,MGSI,P04,2,M12-E2,ERP avancé / élément 2,40.0,M12-E2-EX,Examen,exam,60.0
+M13,Urbanisation SI,F01,MGSI,P05,2,M13-E1,Urbanisation SI / élément 1,60.0,M13-E1-CC,Contrôle continu,control,40.0
+M13,Urbanisation SI,F01,MGSI,P05,2,M13-E1,Urbanisation SI / élément 1,60.0,M13-E1-EX,Examen,exam,60.0
+M13,Urbanisation SI,F01,MGSI,P05,2,M13-E2,Urbanisation SI / élément 2,40.0,M13-E2-CC,Contrôle continu,control,40.0
+M13,Urbanisation SI,F01,MGSI,P05,2,M13-E2,Urbanisation SI / élément 2,40.0,M13-E2-EX,Examen,exam,60.0
+M14,Cybersécurité,F01,MGSI,P06,2,M14-E1,Cybersécurité / élément 1,60.0,M14-E1-CC,Contrôle continu,control,40.0
+M14,Cybersécurité,F01,MGSI,P06,2,M14-E1,Cybersécurité / élément 1,60.0,M14-E1-EX,Examen,exam,60.0
+M14,Cybersécurité,F01,MGSI,P06,2,M14-E2,Cybersécurité / élément 2,40.0,M14-E2-CC,Contrôle continu,control,40.0
+M14,Cybersécurité,F01,MGSI,P06,2,M14-E2,Cybersécurité / élément 2,40.0,M14-E2-EX,Examen,exam,60.0
+M15,Gestion des services IT,F01,MGSI,P07,2,M15-E1,Gestion des services IT / élément 1,60.0,M15-E1-CC,Contrôle continu,control,40.0
+M15,Gestion des services IT,F01,MGSI,P07,2,M15-E1,Gestion des services IT / élément 1,60.0,M15-E1-EX,Examen,exam,60.0
+M15,Gestion des services IT,F01,MGSI,P07,2,M15-E2,Gestion des services IT / élément 2,40.0,M15-E2-CC,Contrôle continu,control,40.0
+M15,Gestion des services IT,F01,MGSI,P07,2,M15-E2,Gestion des services IT / élément 2,40.0,M15-E2-EX,Examen,exam,60.0
+M16,Data Mining,F02,Filière Data (fictive),P08,2,M16-E1,Data Mining / élément 1,60.0,M16-E1-CC,Contrôle continu,control,40.0
+M16,Data Mining,F02,Filière Data (fictive),P08,2,M16-E1,Data Mining / élément 1,60.0,M16-E1-EX,Examen,exam,60.0
+M16,Data Mining,F02,Filière Data (fictive),P08,2,M16-E2,Data Mining / élément 2,40.0,M16-E2-CC,Contrôle continu,control,40.0
+M16,Data Mining,F02,Filière Data (fictive),P08,2,M16-E2,Data Mining / élément 2,40.0,M16-E2-EX,Examen,exam,60.0
+M17,Deep Learning,F02,Filière Data (fictive),P01,2,M17-E1,Deep Learning / élément 1,60.0,M17-E1-CC,Contrôle continu,control,40.0
+M17,Deep Learning,F02,Filière Data (fictive),P01,2,M17-E1,Deep Learning / élément 1,60.0,M17-E1-EX,Examen,exam,60.0
+M17,Deep Learning,F02,Filière Data (fictive),P01,2,M17-E2,Deep Learning / élément 2,40.0,M17-E2-CC,Contrôle continu,control,40.0
+M17,Deep Learning,F02,Filière Data (fictive),P01,2,M17-E2,Deep Learning / élément 2,40.0,M17-E2-EX,Examen,exam,60.0
+M18,Cloud Data,F02,Filière Data (fictive),P02,2,M18-E1,Cloud Data / élément 1,60.0,M18-E1-CC,Contrôle continu,control,40.0
+M18,Cloud Data,F02,Filière Data (fictive),P02,2,M18-E1,Cloud Data / élément 1,60.0,M18-E1-EX,Examen,exam,60.0
+M18,Cloud Data,F02,Filière Data (fictive),P02,2,M18-E2,Cloud Data / élément 2,40.0,M18-E2-CC,Contrôle continu,control,40.0
+M18,Cloud Data,F02,Filière Data (fictive),P02,2,M18-E2,Cloud Data / élément 2,40.0,M18-E2-EX,Examen,exam,60.0
+M19,Bases NoSQL,F02,Filière Data (fictive),P03,2,M19-E1,Bases NoSQL / élément 1,60.0,M19-E1-CC,Contrôle continu,control,40.0
+M19,Bases NoSQL,F02,Filière Data (fictive),P03,2,M19-E1,Bases NoSQL / élément 1,60.0,M19-E1-EX,Examen,exam,60.0
+M19,Bases NoSQL,F02,Filière Data (fictive),P03,2,M19-E2,Bases NoSQL / élément 2,40.0,M19-E2-CC,Contrôle continu,control,40.0
+M19,Bases NoSQL,F02,Filière Data (fictive),P03,2,M19-E2,Bases NoSQL / élément 2,40.0,M19-E2-EX,Examen,exam,60.0
+M20,BI,F02,Filière Data (fictive),P04,2,M20-E1,BI / élément 1,60.0,M20-E1-CC,Contrôle continu,control,40.0
+M20,BI,F02,Filière Data (fictive),P04,2,M20-E1,BI / élément 1,60.0,M20-E1-EX,Examen,exam,60.0
+M20,BI,F02,Filière Data (fictive),P04,2,M20-E2,BI / élément 2,40.0,M20-E2-CC,Contrôle continu,control,40.0
+M20,BI,F02,Filière Data (fictive),P04,2,M20-E2,BI / élément 2,40.0,M20-E2-EX,Examen,exam,60.0
+M21,Gouvernance avancée,F01,MGSI,P05,5,M21-E1,Gouvernance avancée / élément 1,60.0,M21-E1-CC,Contrôle continu,control,40.0
+M21,Gouvernance avancée,F01,MGSI,P05,5,M21-E1,Gouvernance avancée / élément 1,60.0,M21-E1-EX,Examen,exam,60.0
+M21,Gouvernance avancée,F01,MGSI,P05,5,M21-E2,Gouvernance avancée / élément 2,40.0,M21-E2-CC,Contrôle continu,control,40.0
+M21,Gouvernance avancée,F01,MGSI,P05,5,M21-E2,Gouvernance avancée / élément 2,40.0,M21-E2-EX,Examen,exam,60.0
+M22,Architecture entreprise,F01,MGSI,P06,5,M22-E1,Architecture entreprise / élément 1,60.0,M22-E1-CC,Contrôle continu,control,40.0
+M22,Architecture entreprise,F01,MGSI,P06,5,M22-E1,Architecture entreprise / élément 1,60.0,M22-E1-EX,Examen,exam,60.0
+M22,Architecture entreprise,F01,MGSI,P06,5,M22-E2,Architecture entreprise / élément 2,40.0,M22-E2-CC,Contrôle continu,control,40.0
+M22,Architecture entreprise,F01,MGSI,P06,5,M22-E2,Architecture entreprise / élément 2,40.0,M22-E2-EX,Examen,exam,60.0
+M23,Pilotage SI,F01,MGSI,P07,5,M23-E1,Pilotage SI / élément 1,60.0,M23-E1-CC,Contrôle continu,control,40.0
+M23,Pilotage SI,F01,MGSI,P07,5,M23-E1,Pilotage SI / élément 1,60.0,M23-E1-EX,Examen,exam,60.0
+M23,Pilotage SI,F01,MGSI,P07,5,M23-E2,Pilotage SI / élément 2,40.0,M23-E2-CC,Contrôle continu,control,40.0
+M23,Pilotage SI,F01,MGSI,P07,5,M23-E2,Pilotage SI / élément 2,40.0,M23-E2-EX,Examen,exam,60.0
+M24,Sécurité SI,F01,MGSI,P08,5,M24-E1,Sécurité SI / élément 1,60.0,M24-E1-CC,Contrôle continu,control,40.0
+M24,Sécurité SI,F01,MGSI,P08,5,M24-E1,Sécurité SI / élément 1,60.0,M24-E1-EX,Examen,exam,60.0
+M24,Sécurité SI,F01,MGSI,P08,5,M24-E2,Sécurité SI / élément 2,40.0,M24-E2-CC,Contrôle continu,control,40.0
+M24,Sécurité SI,F01,MGSI,P08,5,M24-E2,Sécurité SI / élément 2,40.0,M24-E2-EX,Examen,exam,60.0
+M25,Transformation digitale,F01,MGSI,P01,5,M25-E1,Transformation digitale / élément 1,60.0,M25-E1-CC,Contrôle continu,control,40.0
+M25,Transformation digitale,F01,MGSI,P01,5,M25-E1,Transformation digitale / élément 1,60.0,M25-E1-EX,Examen,exam,60.0
+M25,Transformation digitale,F01,MGSI,P01,5,M25-E2,Transformation digitale / élément 2,40.0,M25-E2-CC,Contrôle continu,control,40.0
+M25,Transformation digitale,F01,MGSI,P01,5,M25-E2,Transformation digitale / élément 2,40.0,M25-E2-EX,Examen,exam,60.0
+M26,MLOps,F02,Filière Data (fictive),P02,5,M26-E1,MLOps / élément 1,60.0,M26-E1-CC,Contrôle continu,control,40.0
+M26,MLOps,F02,Filière Data (fictive),P02,5,M26-E1,MLOps / élément 1,60.0,M26-E1-EX,Examen,exam,60.0
+M26,MLOps,F02,Filière Data (fictive),P02,5,M26-E2,MLOps / élément 2,40.0,M26-E2-CC,Contrôle continu,control,40.0
+M26,MLOps,F02,Filière Data (fictive),P02,5,M26-E2,MLOps / élément 2,40.0,M26-E2-EX,Examen,exam,60.0
+M27,Data Governance,F02,Filière Data (fictive),P03,5,M27-E1,Data Governance / élément 1,60.0,M27-E1-CC,Contrôle continu,control,40.0
+M27,Data Governance,F02,Filière Data (fictive),P03,5,M27-E1,Data Governance / élément 1,60.0,M27-E1-EX,Examen,exam,60.0
+M27,Data Governance,F02,Filière Data (fictive),P03,5,M27-E2,Data Governance / élément 2,40.0,M27-E2-CC,Contrôle continu,control,40.0
+M27,Data Governance,F02,Filière Data (fictive),P03,5,M27-E2,Data Governance / élément 2,40.0,M27-E2-EX,Examen,exam,60.0
+M28,IA générative,F02,Filière Data (fictive),P04,5,M28-E1,IA générative / élément 1,60.0,M28-E1-CC,Contrôle continu,control,40.0
+M28,IA générative,F02,Filière Data (fictive),P04,5,M28-E1,IA générative / élément 1,60.0,M28-E1-EX,Examen,exam,60.0
+M28,IA générative,F02,Filière Data (fictive),P04,5,M28-E2,IA générative / élément 2,40.0,M28-E2-CC,Contrôle continu,control,40.0
+M28,IA générative,F02,Filière Data (fictive),P04,5,M28-E2,IA générative / élément 2,40.0,M28-E2-EX,Examen,exam,60.0
+M29,Big Data,F02,Filière Data (fictive),P05,5,M29-E1,Big Data / élément 1,60.0,M29-E1-CC,Contrôle continu,control,40.0
+M29,Big Data,F02,Filière Data (fictive),P05,5,M29-E1,Big Data / élément 1,60.0,M29-E1-EX,Examen,exam,60.0
+M29,Big Data,F02,Filière Data (fictive),P05,5,M29-E2,Big Data / élément 2,40.0,M29-E2-CC,Contrôle continu,control,40.0
+M29,Big Data,F02,Filière Data (fictive),P05,5,M29-E2,Big Data / élément 2,40.0,M29-E2-EX,Examen,exam,60.0
+M30,Analytique avancée,F02,Filière Data (fictive),P06,5,M30-E1,Analytique avancée / élément 1,60.0,M30-E1-CC,Contrôle continu,control,40.0
+M30,Analytique avancée,F02,Filière Data (fictive),P06,5,M30-E1,Analytique avancée / élément 1,60.0,M30-E1-EX,Examen,exam,60.0
+M30,Analytique avancée,F02,Filière Data (fictive),P06,5,M30-E2,Analytique avancée / élément 2,40.0,M30-E2-CC,Contrôle continu,control,40.0
+M30,Analytique avancée,F02,Filière Data (fictive),P06,5,M30-E2,Analytique avancée / élément 2,40.0,M30-E2-EX,Examen,exam,60.0

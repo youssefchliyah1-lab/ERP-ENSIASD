@@ -1,0 +1,37 @@
+<odoo>
+  <record id="action_school_transcript" model="ir.actions.report">
+    <field name="name">Relevé de notes (prototype)</field>
+    <field name="model">school.enrollment</field>
+    <field name="report_type">qweb-pdf</field>
+    <field name="report_name">ensiasd_school.report_school_transcript</field>
+    <field name="report_file">ensiasd_school.report_school_transcript</field>
+    <field name="groups_id" eval="[(4, ref('group_school_admin')), (4, ref('group_school_student'))]"/>
+  </record>
+  <template id="report_school_transcript">
+    <t t-call="web.html_container">
+      <t t-foreach="docs" t-as="o">
+        <t t-call="web.external_layout">
+          <div class="page">
+            <h2>Relevé de notes — ENSIASD Taroudant</h2>
+            <p>Prototype pédagogique, données fictives — non officiel</p>
+            <p><strong>Étudiant : </strong><span t-field="o.student_id.name"/> (<span t-field="o.student_id.code"/>)<br/>
+              <strong>Filière : </strong><span t-field="o.track_id.name"/><br/>
+              <strong>Année : </strong><span t-field="o.year_id.name"/> — <span t-field="o.level"/></p>
+            <table class="table table-sm table-bordered">
+              <thead><tr><th>Module</th><th>Sem.</th><th>Normale</th><th>Recalculée</th><th>Retenue</th><th>Statut</th></tr></thead>
+              <tbody><tr t-foreach="o.grade_ids" t-as="g">
+                <td><span t-field="g.module_id.name"/></td><td><span t-field="g.semester"/></td>
+                <td><span t-if="g.normal_known" t-field="g.normal"/><span t-else="">—</span></td>
+                <td><span t-if="g.note_retake" t-field="g.recalculated"/><span t-else="">—</span></td>
+                <td><span t-if="g.final_known" t-field="g.final"/><span t-else="">—</span></td><td><span t-field="g.status"/></td>
+              </tr></tbody>
+            </table>
+            <p>Modules clôturés : <span t-field="o.completed"/> / <span t-field="o.expected"/></p>
+            <t t-if="o.decision != 'pending'"><p>Moyenne : <span t-field="o.average"/> / 20 ; non validés : <span t-field="o.failed"/> ; minimum : <span t-field="o.minimum"/>.</p></t>
+            <p><strong>Décision : </strong><span t-field="o.decision"/></p>
+          </div>
+        </t>
+      </t>
+    </t>
+  </template>
+</odoo>
